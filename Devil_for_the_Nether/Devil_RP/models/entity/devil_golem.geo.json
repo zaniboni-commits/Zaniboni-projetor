@@ -1,0 +1,195 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.devil.golem_vulcanizacao",
+        "texture_width": 128,
+        "texture_height": 128,
+        "visible_bounds_width": 4,
+        "visible_bounds_height": 3.5,
+        "visible_bounds_offset": [
+          0,
+          1.5,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "body",
+          "pivot": [
+            0,
+            31,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -9,
+                15,
+                -5
+              ],
+              "size": [
+                18,
+                16,
+                10
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "pivot": [
+            0,
+            31,
+            -2
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5,
+                31,
+                -7
+              ],
+              "size": [
+                10,
+                10,
+                10
+              ],
+              "uv": [
+                0,
+                32
+              ]
+            },
+            {
+              "origin": [
+                -6,
+                40,
+                -8
+              ],
+              "size": [
+                12,
+                2,
+                12
+              ],
+              "uv": [
+                40,
+                32
+              ]
+            }
+          ]
+        },
+        {
+          "name": "rightArm",
+          "pivot": [
+            -12,
+            28,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -15,
+                6,
+                -3
+              ],
+              "size": [
+                6,
+                22,
+                6
+              ],
+              "uv": [
+                0,
+                64
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leftArm",
+          "pivot": [
+            12,
+            28,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                9,
+                6,
+                -3
+              ],
+              "size": [
+                6,
+                22,
+                6
+              ],
+              "uv": [
+                24,
+                64
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "rightLeg",
+          "pivot": [
+            -4,
+            15,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                0,
+                -3
+              ],
+              "size": [
+                7,
+                15,
+                6
+              ],
+              "uv": [
+                48,
+                64
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leftLeg",
+          "pivot": [
+            4,
+            15,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1,
+                0,
+                -3
+              ],
+              "size": [
+                7,
+                15,
+                6
+              ],
+              "uv": [
+                72,
+                64
+              ],
+              "mirror": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

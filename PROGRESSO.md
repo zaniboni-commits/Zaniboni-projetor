@@ -3,18 +3,18 @@
 Última atualização: 2026-12-17. **Nada foi testado dentro do Minecraft ainda.**
 
 ```
-GERAL                  █░░░░░░░░░  ~12%
+GERAL                  ██░░░░░░░░  ~20%
 
 Minério/Núcleo/Bloco   ████████░░   80%
 Ferramentas (3)        █████░░░░░   50%
 Armadura (4)           ████░░░░░░   40%
 Escudo                 ░░░░░░░░░░    0%
 Arco                   ░░░░░░░░░░    0%
-Criaturas (3)          ░░░░░░░░░░    0%
+Criaturas (3)          ████░░░░░░   40%
 Diabo do Nether        ░░░░░░░░░░    0%
 Bioma/estruturas       ░░░░░░░░░░    0%
 História/diálogos      ░░░░░░░░░░    0%
-Animações/sons         ░░░░░░░░░░    0%
+Animações/sons         █░░░░░░░░░   10%
 Empacotar/testar       ██░░░░░░░░   20%
 ```
 
@@ -25,12 +25,15 @@ Empacotar/testar       ██░░░░░░░░   20%
   Valores **provisórios**: dano 9/11/7, durabilidade 2500 (Netherita = 2031).
 - Armadura (4 itens): proteção 4/10/7/4 = 25 (Netherita 20, +25%); durabilidade 814/1184/1110/962 (2x Netherita);
   receitas e reparo com Núcleo. Ícones provisórios. **Capacete usa a imagem 04 (chifres) até confirmação.**
+- Criaturas (Hoglin, Esqueleto, Golem Vulcanização): entidades com vida, ataque, imunidade ao fogo, resistência a repulsão,
+  modelo próprio (caixas), textura procedural provisória, animação de andar, ovos de spawn. Golem e Esqueleto dropam
+  Fragmento Vulcânico. Esqueleto atira flechas. Hoglin sem drop definido. **Sem spawn natural** (aguarda o bioma).
 - Imagens de referência aprovadas salvas em `referencias/`.
 
 ## Falta
 - Armadura: modelo vestido (attachable + geometria + textura), resistência a repulsão/toughness, imunidade ao fogo.
 - Escudo e Arco.
-- Hoglin, Esqueleto e Golem Vulcanização (+ drop Fragmento Vulcânico).
+- Criaturas: modelos/texturas fiéis às referências (08, 09, 10), spawn natural, drop do Hoglin, comportamentos finais.
 - Diabo do Nether: 350 HP, 3 fases, 4 ataques, voo, teleporte, transformação.
 - Terras da Ruína, Castelo do Diabo, Arena.
 - História e diálogos (precisam ser enviados pelo autor).

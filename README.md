@@ -7,18 +7,18 @@ Addon completo para **Minecraft Bedrock**: novas criaturas, equipamentos, minér
 ## 📊 Progresso
 
 ```
-GERAL                  █░░░░░░░░░  ~12%
+GERAL                  ██░░░░░░░░  ~20%
 
 Minério/Núcleo/Bloco   ████████░░   80%
 Ferramentas (3)        █████░░░░░   50%
 Armadura (4)           ████░░░░░░   40%
 Escudo                 ░░░░░░░░░░    0%
 Arco                   ░░░░░░░░░░    0%
-Criaturas (3)          ░░░░░░░░░░    0%
+Criaturas (3)          ████░░░░░░   40%
 Diabo do Nether        ░░░░░░░░░░    0%
 Bioma/estruturas       ░░░░░░░░░░    0%
 História/diálogos      ░░░░░░░░░░    0%
-Animações/sons         ░░░░░░░░░░    0%
+Animações/sons         █░░░░░░░░░   10%
 Empacotar/testar       ██░░░░░░░░   20%
 ```
 
@@ -28,11 +28,12 @@ Empacotar/testar       ██░░░░░░░░   20%
 - Minério Núcleo Infernal, Núcleo Infernal e Bloco (receita, luz, geração no Nether)
 - Espada, Machado e Picareta Infernais (valores e ícones provisórios)
 - Armadura Infernal: itens, receitas, +25% de proteção (25 pts) e durabilidade 2x Netherita (sem modelo vestido ainda)
+- Hoglin, Esqueleto e Golem Vulcanização: comportamento, modelo simples, textura provisória, animação de andar, drops (Fragmento Vulcânico) e ovos de spawn
 - Nomes em pt_BR e en_US
 
 ### 🔲 Falta
 - Modelo da armadura vestida (attachables/geometria), Escudo e Arco
-- Hoglin, Esqueleto e Golem Vulcanização
+- Modelos/texturas finais das criaturas (os atuais são provisórios) e spawn nas Terras da Ruína
 - Diabo do Nether (350 HP, 3 fases, 4 ataques, voo, teleporte)
 - Terras da Ruína, Castelo do Diabo e Arena
 - História, diálogos e cutscene

@@ -14,7 +14,7 @@ Referências visuais aprovadas em `referencias/` (não substituir). Ver `PROGRES
 ## Próximos passos sugeridos
 1. Testar a v0.1.x no jogo (nomes, mineração, drop, geração no Nether, receitas, ferramentas).
 2. Armadura: itens já criados (stats ok). Falta attachables + geometria + textura vestida; confirmar capacete (hoje usa a imagem 04).
-3. Hoglin/Esqueleto/Golem (entidades, geo, texturas, drops).
+3. Criaturas já existem (provisórias). Falta modelo/textura fiéis às referências, spawn e drop do Hoglin.
 4. Diabo do Nether via Script API (3 fases).
 5. Bioma/estruturas, história, animações e sons.
 

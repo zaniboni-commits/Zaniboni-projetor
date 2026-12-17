@@ -25,6 +25,9 @@
     },
     "botas_infernais": {
       "textures": "textures/items/botas_infernais"
+    },
+    "fragmento_vulcanico": {
+      "textures": "textures/items/fragmento_vulcanico"
     }
   }
 }
