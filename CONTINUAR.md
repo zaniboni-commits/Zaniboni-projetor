@@ -6,7 +6,7 @@ Referências visuais aprovadas em `referencias/` (não substituir). Ver `PROGRES
 ## Perguntas em aberto (precisam de resposta)
 1. ~~Qual capacete é o aprovado?~~ **Resolvido (17/12):** o capacete com chifres (`referencias/04_capacete_chifres.jpg`).
    Peitoral = `03`, botas = `01`, calças = recorte do conjunto `02`.
-2. `09_criatura_humanoide.png` é o Esqueleto Vulcanização?
+2. ~~`09` é o Esqueleto Vulcanização?~~ **Resolvido (17/12):** sim. Referências: Diabo = `11`, Golem = `10`, Esqueleto = `09`, Hoglin = `08`.
 3. Qual versão do Bedrock está instalada? (`min_engine_version` está em 1.21.0, provisória.)
 4. Valores de dano/durabilidade das ferramentas estão ok? (provisórios)
 5. Texto da história e dos diálogos (precisa ser enviado; não foi recuperado).
