@@ -25,7 +25,8 @@ Empacotar/testar       ██░░░░░░░░   20%
   Valores **provisórios**: dano 9/11/7, durabilidade 2500 (Netherita = 2031).
 - Armadura (4 itens): proteção 4/10/7/4 = 25 (Netherita 20, +25%); durabilidade 814/1184/1110/962 (2x Netherita);
   receitas e reparo com Núcleo. Capacete vestido com chifres (geometria própria, não testada). Modelo vestido (4 attachables + 2 texturas 64x32 no layout vanilla,
-  com cruz no peitoral e solas brilhando). Ícones e texturas provisórios. Capacete com chifres (imagem 04) confirmado como o aprovado.
+  com cruz no peitoral e solas brilhando). Ícones 16x16 e texturas vestidas refeitos a partir das referências aprovadas (pedra rachada com lava, cruz no peitoral,
+  faixa laranja e sola marrom nas botas, pés brilhando nas calças); ainda provisórios, sem teste no jogo. Capacete com chifres (imagem 04) confirmado como o aprovado.
 - Criaturas (Hoglin, Esqueleto, Golem Vulcanização): entidades com vida, ataque, imunidade ao fogo, resistência a repulsão,
   modelo próprio (caixas), textura procedural provisória, animação de andar, ovos de spawn. Golem e Esqueleto dropam
   Fragmento Vulcânico. Esqueleto atira flechas. Hoglin sem drop definido. **Sem spawn natural** (aguarda o bioma).
