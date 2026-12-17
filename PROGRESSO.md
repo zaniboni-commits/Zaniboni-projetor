@@ -3,7 +3,7 @@
 Última atualização: 2026-12-17. **Nada foi testado dentro do Minecraft ainda.**
 
 ```
-GERAL                  ████░░░░░░  ~45%
+GERAL                  ████░░░░░░  ~46%
 
 Minério/Núcleo/Bloco   ████████░░   80%
 Ferramentas (3)        █████░░░░░   50%
@@ -11,7 +11,7 @@ Armadura (4)           ██████████  100%  construída (teste 
 Escudo                 ██████░░░░   60%
 Arco                   ██████░░░░   60%
 Criaturas (3)          ████░░░░░░   40%
-Diabo do Nether        ███████░░░   70%
+Diabo do Nether        ████████░░   75%
 Bioma/estruturas       ░░░░░░░░░░    0%
 História/diálogos      ░░░░░░░░░░    0%
 Animações/sons         ███░░░░░░░   30%
@@ -36,7 +36,10 @@ Empacotar/testar       ██░░░░░░░░   20%
 - Pack `Devil_Scripts_BP` separado (usa `@minecraft/server` 2.7.0, `min_engine_version` 1.21.114 conforme o Bedrock Wiki);
   separado para que, se a versão não bater com o jogo, só ele falhe.
 - **Diabo do Nether** (`devil:diabo_nether`): 350 HP, imune a fogo/lava, resistência a repulsão (0.8 → 1.0), ataque corpo a corpo 14/18/24,
-  barra de chefe, modelo 3D próprio baseado na referência 11 (chifres curvos, espinhos, cauda), 3 texturas por fase (emissivas).
+  barra de chefe, modelo 3D de caixas (chifres em meia-lua, espinhos, cauda). **Textura 512x512 recortada da própria imagem de referência 11**
+  (projeção frontal da imagem sobre o modelo: rosto com olhos vermelhos, peito com lava, placas dos braços/pernas, garras pretas),
+  com 3 versões por fase (lava mais larga e amarela a cada fase; lava e olhos emissivos). Comparação em `referencias/comparacao_diabo_referencia_vs_modelo.png`.
+  Limites: o modelo é de caixas retas (a imagem tem braços dobrados), e costas/laterais não aparecem na imagem, então foram estendidas a partir das bordas.
   Fases por vida (>66%, >33%, abaixo): eventos `devil:fase_2/3` mudam tamanho (1.0/1.15/1.35), velocidade, dano e textura.
   Scripts (`Devil_Scripts_BP/scripts/boss.js`): Bola de Fogo (todas as fases), Teleporte e Impacto Demoníaco (fase 2+),
   Raio do Abismo e Voo (fase 3), título + rugido na apresentação, mensagem na morte. Drop provisório: 6-10 Núcleos + 8-16 Fragmentos.
@@ -48,7 +51,7 @@ Empacotar/testar       ██░░░░░░░░   20%
   ou torto, trocar a geometria do attachable de volta para `geometry.humanoid.armor.helmet`);
   imunidade do item ao fogo (`minecraft:fire_resistant`, sintaxe não confirmada); resistência a repulsão não existe como componente de data-driven.
 - Escudo e Arco: referências visuais, modelo 3D, animação de puxar o arco.
-- Diabo: animações de ataque/voo, sons próprios, cutscene com câmera, arena/invocação, textura pintada à mão, valores de balanceamento.
+- Diabo: animações de ataque/voo, sons próprios, cutscene com câmera, arena/invocação, valores de balanceamento.
 - Criaturas: modelos/texturas fiéis às referências (08, 09, 10), spawn natural, drop do Hoglin, comportamentos finais.
 - Diabo do Nether: 350 HP, 3 fases, 4 ataques, voo, teleporte, transformação.
 - Terras da Ruína, Castelo do Diabo, Arena.
