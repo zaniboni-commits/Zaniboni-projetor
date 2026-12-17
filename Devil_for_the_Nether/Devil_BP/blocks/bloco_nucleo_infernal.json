@@ -1,0 +1,25 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:block": {
+    "description": {
+      "identifier": "devil:bloco_nucleo_infernal",
+      "menu_category": {
+        "category": "nature"
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 5.0
+      },
+      "minecraft:map_color": "#342B25",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "bloco_nucleo_infernal",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:light_emission": 8,
+      "tag:minecraft:is_pickaxe_item_destructible": {}
+    }
+  }
+}

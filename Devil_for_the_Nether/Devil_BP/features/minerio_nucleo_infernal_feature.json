@@ -1,0 +1,13 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "devil:minerio_nucleo_infernal_feature"
+    },
+    "count": 1,
+    "places_block": "devil:minerio_nucleo_infernal",
+    "may_replace": [
+      "minecraft:netherrack"
+    ]
+  }
+}

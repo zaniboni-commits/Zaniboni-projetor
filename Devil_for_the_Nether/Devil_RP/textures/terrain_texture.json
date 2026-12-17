@@ -1,0 +1,14 @@
+{
+  "resource_pack_name": "Devil for the Nether",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "minerio_nucleo_infernal": {
+      "textures": "textures/blocks/minerio_nucleo_infernal"
+    },
+    "bloco_nucleo_infernal": {
+      "textures": "textures/blocks/bloco_nucleo_infernal"
+    }
+  }
+}

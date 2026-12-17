@@ -1,0 +1,11 @@
+{
+  "format_version": "1.19.30",
+  "devil:minerio_nucleo_infernal": {
+    "textures": "minerio_nucleo_infernal",
+    "sound": "stone"
+  },
+  "devil:bloco_nucleo_infernal": {
+    "textures": "bloco_nucleo_infernal",
+    "sound": "stone"
+  }
+}
