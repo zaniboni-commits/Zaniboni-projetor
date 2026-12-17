@@ -1,1 +1,45 @@
-# Zaniboni-projetor
+# Devil for the Nether
+
+Addon completo para **Minecraft Bedrock**: novas criaturas, equipamentos, minério, bioma, estruturas, chefe final (Diabo do Nether) e uma história própria.
+
+> ⚠️ **Nada foi testado dentro do Minecraft ainda.** Os números abaixo medem o que existe nos arquivos.
+
+## 📊 Progresso
+
+```
+GERAL                  █░░░░░░░░░   ~8%
+
+Minério/Núcleo/Bloco   ████████░░   80%
+Ferramentas (3)        █████░░░░░   50%
+Armadura (4) + Escudo  ░░░░░░░░░░    0%
+Arco                   ░░░░░░░░░░    0%
+Criaturas (3)          ░░░░░░░░░░    0%
+Diabo do Nether        ░░░░░░░░░░    0%
+Bioma/estruturas       ░░░░░░░░░░    0%
+História/diálogos      ░░░░░░░░░░    0%
+Animações/sons         ░░░░░░░░░░    0%
+Empacotar/testar       ██░░░░░░░░   20%
+```
+
+*Atualizado em 17/12/2026.*
+
+### ✅ Feito
+- Minério Núcleo Infernal, Núcleo Infernal e Bloco (receita, luz, geração no Nether)
+- Espada, Machado e Picareta Infernais (valores e ícones provisórios)
+- Nomes em pt_BR e en_US
+
+### 🔲 Falta
+- Armadura (+25% de proteção, durabilidade 2x Netherita), Escudo e Arco
+- Hoglin, Esqueleto e Golem Vulcanização
+- Diabo do Nether (350 HP, 3 fases, 4 ataques, voo, teleporte)
+- Terras da Ruína, Castelo do Diabo e Arena
+- História, diálogos e cutscene
+- Animações, sons e efeitos
+- Testes no jogo
+
+## 📁 Estrutura
+- `Devil_for_the_Nether/Devil_BP` — Behavior Pack
+- `Devil_for_the_Nether/Devil_RP` — Resource Pack
+- `referencias/` — imagens de referência aprovadas
+- [`PROGRESSO.md`](PROGRESSO.md) — detalhes do progresso
+- [`CONTINUAR.md`](CONTINUAR.md) — pendências e próximos passos
