@@ -13,8 +13,8 @@
         "baby": "textures/models/armor/devil_infernal_1"
       },
       "geometry": {
-        "default": "geometry.humanoid.armor.helmet",
-        "baby": "geometry.humanoid.baby.armor.helmet"
+        "default": "geometry.devil.armor.helmet",
+        "baby": "geometry.devil.armor.helmet"
       },
       "scripts": {
         "parent_setup": "v.helmet_layer_visible = false;",

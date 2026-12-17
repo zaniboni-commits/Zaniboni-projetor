@@ -13,7 +13,7 @@ Referências visuais aprovadas em `referencias/` (não substituir). Ver `PROGRES
 
 ## Próximos passos sugeridos
 1. Testar a v0.1.x no jogo (nomes, mineração, drop, geração no Nether, receitas, ferramentas).
-2. Armadura em 80%: itens, stats e modelo vestido (padrão) prontos. Falta o capacete vestido com chifres e testar no jogo.
+2. Armadura em 80%: itens, stats e modelo vestido (padrão) prontos. Capacete vestido com chifres feito (geometria própria, NÃO testada). Falta testar no jogo; se falhar, voltar o attachable do capacete para `geometry.humanoid.armor.helmet`.
 3. Criaturas já existem (provisórias). Falta modelo/textura fiéis às referências, spawn e drop do Hoglin.
 4. Diabo do Nether via Script API (3 fases).
 5. Bioma/estruturas, história, animações e sons.
