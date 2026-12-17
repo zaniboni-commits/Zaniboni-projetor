@@ -17,8 +17,11 @@
 - Verificar no jogo: nomes, mineração com picareta, drop, geração no Nether (feature rule pode precisar de ajuste), receita, luz do bloco.
 - `min_engine_version` 1.21.0 é provisória; ajustar à versão instalada.
 
+## Em desenvolvimento (não testado)
+- Espada, Machado e Picareta Infernais (valores e ícones provisórios).
+
 ## Ainda não existe
-Terras da Ruína, mobs, equipamentos, Diabo do Nether, história, animações e sons.
+Terras da Ruína, mobs, armadura, escudo, arco, Diabo do Nether, história, animações e sons.
 
 ## Instalação
 Compacte cada pasta (Devil_BP e Devil_RP) em .mcpack, ou coloque nas pastas development_behavior_packs / development_resource_packs. Ative os dois no mundo.

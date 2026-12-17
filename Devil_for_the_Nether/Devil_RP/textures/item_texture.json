@@ -4,6 +4,15 @@
   "texture_data": {
     "nucleo_infernal": {
       "textures": "textures/items/nucleo_infernal"
+    },
+    "espada_infernal": {
+      "textures": "textures/items/espada_infernal"
+    },
+    "machado_infernal": {
+      "textures": "textures/items/machado_infernal"
+    },
+    "picareta_infernal": {
+      "textures": "textures/items/picareta_infernal"
     }
   }
 }

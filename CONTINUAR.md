@@ -1,0 +1,23 @@
+# Para continuar (handoff)
+
+Contexto: addon Bedrock `devil:`. Código em `Devil_for_the_Nether/` (Devil_BP e Devil_RP).
+Referências visuais aprovadas em `referencias/` (não substituir). Ver `PROGRESSO.md`.
+
+## Perguntas em aberto (precisam de resposta)
+1. Qual capacete é o aprovado? `referencias/04_capacete_chifres.jpg` (chifres) ou o capacete do
+   conjunto em `02_conjunto_armadura.jpg` (cubos brilhantes)?
+2. `09_criatura_humanoide.png` é o Esqueleto Vulcanização?
+3. Qual versão do Bedrock está instalada? (`min_engine_version` está em 1.21.0, provisória.)
+4. Valores de dano/durabilidade das ferramentas estão ok? (provisórios)
+5. Texto da história e dos diálogos (precisa ser enviado; não foi recuperado).
+
+## Próximos passos sugeridos
+1. Testar a v0.1.x no jogo (nomes, mineração, drop, geração no Nether, receitas, ferramentas).
+2. Armadura: itens `minecraft:wearable`, durabilidade e proteção, attachables + geometria.
+3. Hoglin/Esqueleto/Golem (entidades, geo, texturas, drops).
+4. Diabo do Nether via Script API (3 fases).
+5. Bioma/estruturas, história, animações e sons.
+
+## Regras do projeto
+- Não substituir modelos/capacete/itens já aprovados.
+- Não declarar algo concluído sem verificar os arquivos e testar no Minecraft.

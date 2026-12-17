@@ -1,3 +1,6 @@
 tile.devil:minerio_nucleo_infernal.name=Infernal Core Ore
 tile.devil:bloco_nucleo_infernal.name=Block of Infernal Core
 item.devil:nucleo_infernal=Infernal Core
+item.devil:espada_infernal=Infernal Sword
+item.devil:machado_infernal=Infernal Axe
+item.devil:picareta_infernal=Infernal Pickaxe
