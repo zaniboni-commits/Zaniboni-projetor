@@ -12,6 +12,7 @@ Referências visuais aprovadas em `referencias/` (não substituir). Ver `PROGRES
 5. Texto da história e dos diálogos (precisa ser enviado; não foi recuperado).
 
 ## Novo
+9. Para as criaturas (Golem, Esqueleto, Hoglin): enviar os GLB **reduzidos** da Meshy (abaixo de 25 MB, ou anexar no chat). Os scripts de conversão estão em `ferramentas/`.
 8. Valores do chefe estão provisórios (dano 14/18/24, drops, recargas dos ataques). Ajustar se quiser.
 6. Enviar imagens de referência do **arco** e do **escudo** (não havia nenhuma; os ícones atuais são inventados por mim).
 7. O pack de scripts usa `@minecraft/server` 2.7.0; confirmar se a versão do jogo aceita.

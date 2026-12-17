@@ -7,7 +7,7 @@ Addon completo para **Minecraft Bedrock**: novas criaturas, equipamentos, minér
 ## 📊 Progresso
 
 ```
-GERAL                  ████░░░░░░  ~46%
+GERAL                  ████░░░░░░  ~47%
 
 Minério/Núcleo/Bloco   ████████░░   80%
 Ferramentas (3)        █████░░░░░   50%
@@ -15,7 +15,7 @@ Armadura (4)           ██████████  100%  construída (teste 
 Escudo                 ██████░░░░   60%
 Arco                   ██████░░░░   60%
 Criaturas (3)          ████░░░░░░   40%
-Diabo do Nether        ████████░░   75%
+Diabo do Nether        ████████░░   80%
 Bioma/estruturas       ░░░░░░░░░░    0%
 História/diálogos      ░░░░░░░░░░    0%
 Animações/sons         ███░░░░░░░   30%
@@ -30,7 +30,7 @@ Empacotar/testar       ██░░░░░░░░   20%
 - Armadura Infernal: itens, receitas, +25% de proteção (25 pts) e durabilidade 2x Netherita e modelo vestido (attachables + texturas provisórias, capacete vestido com chifres em modelo 3D próprio, não testado)
 - Hoglin, Esqueleto e Golem Vulcanização: comportamento, modelo simples, textura provisória, animação de andar, drops (Fragmento Vulcânico) e ovos de spawn
 - Escudo Infernal (bloqueio por script: segurar + agachar) e Arco Infernal (usa flechas comuns); ícones provisórios
-- Diabo do Nether (textura recortada da imagem de referência aprovada): 350 HP, 3 fases (transformação com aumento de tamanho e textura), 5 ataques por script (Bola de Fogo Infernal, Impacto Demoníaco, Raio do Abismo, Teleporte, Voo), apresentação com título e rugido, barra de chefe
+- Diabo do Nether (modelo e textura convertidos do GLB da Meshy): 350 HP, 3 fases (transformação com aumento de tamanho e textura), 5 ataques por script (Bola de Fogo Infernal, Impacto Demoníaco, Raio do Abismo, Teleporte, Voo), apresentação com título e rugido, barra de chefe
 - Nomes em pt_BR e en_US
 
 ### 🔲 Falta
@@ -46,6 +46,7 @@ Empacotar/testar       ██░░░░░░░░   20%
 - `Devil_for_the_Nether/Devil_BP` — Behavior Pack
 - `Devil_for_the_Nether/Devil_RP` — Resource Pack
 - `Devil_for_the_Nether/Devil_Scripts_BP` — Scripts (escudo; depois o chefe). Pack separado
-- `referencias/` — imagens de referência aprovadas
+- `referencias/` — imagens de referência aprovadas e comparações do modelo
+- `ferramentas/` — scripts que convertem GLB da Meshy em geometria Bedrock
 - [`PROGRESSO.md`](PROGRESSO.md) — detalhes do progresso
 - [`CONTINUAR.md`](CONTINUAR.md) — pendências e próximos passos
