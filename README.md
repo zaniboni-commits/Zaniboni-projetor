@@ -7,7 +7,7 @@ Addon completo para **Minecraft Bedrock**: novas criaturas, equipamentos, minér
 ## 📊 Progresso
 
 ```
-GERAL                  ███░░░░░░░  ~33%
+GERAL                  ████░░░░░░  ~45%
 
 Minério/Núcleo/Bloco   ████████░░   80%
 Ferramentas (3)        █████░░░░░   50%
@@ -15,10 +15,10 @@ Armadura (4)           ██████████  100%  construída (teste 
 Escudo                 ██████░░░░   60%
 Arco                   ██████░░░░   60%
 Criaturas (3)          ████░░░░░░   40%
-Diabo do Nether        ░░░░░░░░░░    0%
+Diabo do Nether        ███████░░░   70%
 Bioma/estruturas       ░░░░░░░░░░    0%
 História/diálogos      ░░░░░░░░░░    0%
-Animações/sons         █░░░░░░░░░   10%
+Animações/sons         ███░░░░░░░   30%
 Empacotar/testar       ██░░░░░░░░   20%
 ```
 
@@ -30,12 +30,13 @@ Empacotar/testar       ██░░░░░░░░   20%
 - Armadura Infernal: itens, receitas, +25% de proteção (25 pts) e durabilidade 2x Netherita e modelo vestido (attachables + texturas provisórias, capacete vestido com chifres em modelo 3D próprio, não testado)
 - Hoglin, Esqueleto e Golem Vulcanização: comportamento, modelo simples, textura provisória, animação de andar, drops (Fragmento Vulcânico) e ovos de spawn
 - Escudo Infernal (bloqueio por script: segurar + agachar) e Arco Infernal (usa flechas comuns); ícones provisórios
+- Diabo do Nether: 350 HP, 3 fases (transformação com aumento de tamanho e textura), 5 ataques por script (Bola de Fogo Infernal, Impacto Demoníaco, Raio do Abismo, Teleporte, Voo), apresentação com título e rugido, barra de chefe
 - Nomes em pt_BR e en_US
 
 ### 🔲 Falta
 - Escudo e Arco: modelos/animações finais (não há imagem de referência ainda)
 - Modelos/texturas finais das criaturas (os atuais são provisórios) e spawn nas Terras da Ruína
-- Diabo do Nether (350 HP, 3 fases, 4 ataques, voo, teleporte)
+- Diabo do Nether: animações de ataque, sons próprios, cutscene com câmera, arena e spawn (invocação)
 - Terras da Ruína, Castelo do Diabo e Arena
 - História, diálogos e cutscene
 - Animações, sons e efeitos

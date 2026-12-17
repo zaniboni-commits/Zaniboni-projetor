@@ -1,0 +1,38 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "devil:diabo_nether",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "fase1": "textures/entity/diabo_nether_1",
+        "fase2": "textures/entity/diabo_nether_2",
+        "fase3": "textures/entity/diabo_nether_3"
+      },
+      "geometry": {
+        "default": "geometry.devil.diabo_nether"
+      },
+      "animations": {
+        "walk": "animation.devil.diabo.walk",
+        "idle": "animation.devil.diabo.idle",
+        "look": "animation.devil.diabo.look"
+      },
+      "scripts": {
+        "animate": [
+          "idle",
+          "walk",
+          "look"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.devil.diabo"
+      ],
+      "spawn_egg": {
+        "base_color": "#2E2424",
+        "overlay_color": "#FF1E1E"
+      }
+    }
+  }
+}

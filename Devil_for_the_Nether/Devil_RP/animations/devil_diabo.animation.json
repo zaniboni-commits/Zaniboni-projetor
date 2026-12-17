@@ -1,0 +1,83 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.devil.diabo.walk": {
+      "loop": true,
+      "bones": {
+        "rightLeg": {
+          "rotation": [
+            "Math.cos(query.modified_distance_moved * 30) * 35 * query.modified_move_speed",
+            0,
+            0
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            "-Math.cos(query.modified_distance_moved * 30) * 35 * query.modified_move_speed",
+            0,
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            "-Math.cos(query.modified_distance_moved * 30) * 25 * query.modified_move_speed",
+            0,
+            0
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            "Math.cos(query.modified_distance_moved * 30) * 25 * query.modified_move_speed",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.devil.diabo.idle": {
+      "loop": true,
+      "bones": {
+        "tail1": {
+          "rotation": [
+            0,
+            "Math.sin(query.life_time * 90) * 10",
+            0
+          ]
+        },
+        "tail2": {
+          "rotation": [
+            -20,
+            "Math.sin(query.life_time * 90 + 40) * 12",
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            "Math.sin(query.life_time * 70) * 3",
+            0,
+            0
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            "-Math.sin(query.life_time * 70) * 3",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.devil.diabo.look": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "query.target_x_rotation",
+            "query.target_y_rotation",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

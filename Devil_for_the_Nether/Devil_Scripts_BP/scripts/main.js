@@ -1,4 +1,5 @@
 import { world, system, EquipmentSlot } from "@minecraft/server";
+import "./boss.js";
 
 // ===== Escudo Infernal =====
 // Bloqueio: segurando o escudo (mão principal ou secundária) e agachado (sneak),

@@ -26,8 +26,10 @@
 
 - Escudo e Arco Infernais (provisórios). O bloqueio do escudo está em `Devil_Scripts_BP` (ative esse pack também).
 
+- Diabo do Nether (ovo de spawn no criativo; precisa do pack de scripts ativo para os ataques e as fases por script).
+
 ## Ainda não existe
-Terras da Ruína, modelo da armadura vestida, Diabo do Nether, história, animações e sons.
+Terras da Ruína, modelo da armadura vestida, história, animações e sons.
 
 ## Instalação
 Compacte cada pasta (Devil_BP e Devil_RP) em .mcpack, ou coloque nas pastas development_behavior_packs / development_resource_packs. Ative os dois no mundo.

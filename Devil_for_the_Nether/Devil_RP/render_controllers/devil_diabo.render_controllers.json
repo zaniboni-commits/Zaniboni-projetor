@@ -1,0 +1,25 @@
+{
+  "format_version": "1.10.0",
+  "render_controllers": {
+    "controller.render.devil.diabo": {
+      "arrays": {
+        "textures": {
+          "array.fases": [
+            "texture.fase1",
+            "texture.fase2",
+            "texture.fase3"
+          ]
+        }
+      },
+      "geometry": "geometry.default",
+      "materials": [
+        {
+          "*": "material.default"
+        }
+      ],
+      "textures": [
+        "array.fases[query.variant]"
+      ]
+    }
+  }
+}

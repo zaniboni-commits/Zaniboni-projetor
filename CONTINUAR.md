@@ -12,6 +12,7 @@ Referências visuais aprovadas em `referencias/` (não substituir). Ver `PROGRES
 5. Texto da história e dos diálogos (precisa ser enviado; não foi recuperado).
 
 ## Novo
+8. Valores do chefe estão provisórios (dano 14/18/24, drops, recargas dos ataques). Ajustar se quiser.
 6. Enviar imagens de referência do **arco** e do **escudo** (não havia nenhuma; os ícones atuais são inventados por mim).
 7. O pack de scripts usa `@minecraft/server` 2.7.0; confirmar se a versão do jogo aceita.
 
@@ -19,7 +20,7 @@ Referências visuais aprovadas em `referencias/` (não substituir). Ver `PROGRES
 1. Testar a v0.1.x no jogo (nomes, mineração, drop, geração no Nether, receitas, ferramentas).
 2. Armadura em 80%: itens, stats e modelo vestido (padrão) prontos. Capacete vestido com chifres feito (geometria própria, NÃO testada). Falta testar no jogo; se falhar, voltar o attachable do capacete para `geometry.humanoid.armor.helmet`.
 3. Criaturas já existem (provisórias). Falta modelo/textura fiéis às referências, spawn e drop do Hoglin.
-4. Diabo do Nether via Script API (3 fases).
+4. Diabo do Nether: feito (provisório, ver PROGRESSO.md). Falta animações de ataque, sons, cutscene, arena, invocação e balanceamento.
 5. Bioma/estruturas, história, animações e sons.
 
 ## Regras do projeto
