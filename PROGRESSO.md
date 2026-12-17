@@ -24,7 +24,7 @@ Empacotar/testar       ██░░░░░░░░   20%
 - Espada, Machado e Picareta Infernais (dano, durabilidade, reparo com Núcleo, receitas).
   Valores **provisórios**: dano 9/11/7, durabilidade 2500 (Netherita = 2031).
 - Armadura (4 itens): proteção 4/10/7/4 = 25 (Netherita 20, +25%); durabilidade 814/1184/1110/962 (2x Netherita);
-  receitas e reparo com Núcleo. Ícones provisórios. **Capacete usa a imagem 04 (chifres) até confirmação.**
+  receitas e reparo com Núcleo. Ícones provisórios. Capacete com chifres (imagem 04) confirmado como o aprovado.
 - Criaturas (Hoglin, Esqueleto, Golem Vulcanização): entidades com vida, ataque, imunidade ao fogo, resistência a repulsão,
   modelo próprio (caixas), textura procedural provisória, animação de andar, ovos de spawn. Golem e Esqueleto dropam
   Fragmento Vulcânico. Esqueleto atira flechas. Hoglin sem drop definido. **Sem spawn natural** (aguarda o bioma).
