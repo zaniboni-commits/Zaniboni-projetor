@@ -13,6 +13,18 @@
     },
     "picareta_infernal": {
       "textures": "textures/items/picareta_infernal"
+    },
+    "capacete_infernal": {
+      "textures": "textures/items/capacete_infernal"
+    },
+    "peitoral_infernal": {
+      "textures": "textures/items/peitoral_infernal"
+    },
+    "calcas_infernais": {
+      "textures": "textures/items/calcas_infernais"
+    },
+    "botas_infernais": {
+      "textures": "textures/items/botas_infernais"
     }
   }
 }

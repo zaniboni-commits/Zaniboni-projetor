@@ -7,11 +7,12 @@ Addon completo para **Minecraft Bedrock**: novas criaturas, equipamentos, minér
 ## 📊 Progresso
 
 ```
-GERAL                  █░░░░░░░░░   ~8%
+GERAL                  █░░░░░░░░░  ~12%
 
 Minério/Núcleo/Bloco   ████████░░   80%
 Ferramentas (3)        █████░░░░░   50%
-Armadura (4) + Escudo  ░░░░░░░░░░    0%
+Armadura (4)           ████░░░░░░   40%
+Escudo                 ░░░░░░░░░░    0%
 Arco                   ░░░░░░░░░░    0%
 Criaturas (3)          ░░░░░░░░░░    0%
 Diabo do Nether        ░░░░░░░░░░    0%
@@ -26,10 +27,11 @@ Empacotar/testar       ██░░░░░░░░   20%
 ### ✅ Feito
 - Minério Núcleo Infernal, Núcleo Infernal e Bloco (receita, luz, geração no Nether)
 - Espada, Machado e Picareta Infernais (valores e ícones provisórios)
+- Armadura Infernal: itens, receitas, +25% de proteção (25 pts) e durabilidade 2x Netherita (sem modelo vestido ainda)
 - Nomes em pt_BR e en_US
 
 ### 🔲 Falta
-- Armadura (+25% de proteção, durabilidade 2x Netherita), Escudo e Arco
+- Modelo da armadura vestida (attachables/geometria), Escudo e Arco
 - Hoglin, Esqueleto e Golem Vulcanização
 - Diabo do Nether (350 HP, 3 fases, 4 ataques, voo, teleporte)
 - Terras da Ruína, Castelo do Diabo e Arena

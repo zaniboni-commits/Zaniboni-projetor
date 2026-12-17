@@ -3,11 +3,12 @@
 Última atualização: 2026-12-17. **Nada foi testado dentro do Minecraft ainda.**
 
 ```
-GERAL                  █░░░░░░░░░   ~8%
+GERAL                  █░░░░░░░░░  ~12%
 
-Minério/Núcleo/Bloco   ████████░░   80%  falta testar no jogo
-Ferramentas (3)        █████░░░░░   50%  itens+receitas ok; ícones provisórios; sem modelo 3D
-Armadura (4) + Escudo  ░░░░░░░░░░    0%
+Minério/Núcleo/Bloco   ████████░░   80%
+Ferramentas (3)        █████░░░░░   50%
+Armadura (4)           ████░░░░░░   40%
+Escudo                 ░░░░░░░░░░    0%
 Arco                   ░░░░░░░░░░    0%
 Criaturas (3)          ░░░░░░░░░░    0%
 Diabo do Nether        ░░░░░░░░░░    0%
@@ -22,10 +23,12 @@ Empacotar/testar       ██░░░░░░░░   20%
 - Nomes pt_BR/en_US, pack_icon provisório, tag de picareta, geração do minério no Nether.
 - Espada, Machado e Picareta Infernais (dano, durabilidade, reparo com Núcleo, receitas).
   Valores **provisórios**: dano 9/11/7, durabilidade 2500 (Netherita = 2031).
+- Armadura (4 itens): proteção 4/10/7/4 = 25 (Netherita 20, +25%); durabilidade 814/1184/1110/962 (2x Netherita);
+  receitas e reparo com Núcleo. Ícones provisórios. **Capacete usa a imagem 04 (chifres) até confirmação.**
 - Imagens de referência aprovadas salvas em `referencias/`.
 
 ## Falta
-- Armadura (capacete, peitoral, calças, botas): +25% de proteção, durabilidade 2x Netherita.
+- Armadura: modelo vestido (attachable + geometria + textura), resistência a repulsão/toughness, imunidade ao fogo.
 - Escudo e Arco.
 - Hoglin, Esqueleto e Golem Vulcanização (+ drop Fragmento Vulcânico).
 - Diabo do Nether: 350 HP, 3 fases, 4 ataques, voo, teleporte, transformação.

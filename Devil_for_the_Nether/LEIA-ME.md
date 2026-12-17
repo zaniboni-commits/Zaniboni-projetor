@@ -20,8 +20,10 @@
 ## Em desenvolvimento (não testado)
 - Espada, Machado e Picareta Infernais (valores e ícones provisórios).
 
+- Armadura Infernal (4 peças): proteção total 25, durabilidade 2x Netherita. Sem modelo vestido ainda.
+
 ## Ainda não existe
-Terras da Ruína, mobs, armadura, escudo, arco, Diabo do Nether, história, animações e sons.
+Terras da Ruína, mobs, modelo da armadura vestida, escudo, arco, Diabo do Nether, história, animações e sons.
 
 ## Instalação
 Compacte cada pasta (Devil_BP e Devil_RP) em .mcpack, ou coloque nas pastas development_behavior_packs / development_resource_packs. Ative os dois no mundo.

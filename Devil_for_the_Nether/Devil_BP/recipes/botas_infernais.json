@@ -1,0 +1,24 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "devil:botas_infernais"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "X X",
+      "X X"
+    ],
+    "key": {
+      "X": {
+        "item": "devil:nucleo_infernal"
+      }
+    },
+    "result": {
+      "item": "devil:botas_infernais",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "devil:capacete_infernal"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "XXX",
+      "X X"
+    ],
+    "key": {
+      "X": {
+        "item": "devil:nucleo_infernal"
+      }
+    },
+    "result": {
+      "item": "devil:capacete_infernal",
+      "count": 1
+    }
+  }
+}
