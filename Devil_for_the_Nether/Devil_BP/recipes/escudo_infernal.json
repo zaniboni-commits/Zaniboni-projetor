@@ -1,0 +1,28 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "devil:escudo_infernal"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "XXX",
+      "XSX",
+      " X "
+    ],
+    "key": {
+      "X": {
+        "item": "devil:nucleo_infernal"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "devil:escudo_infernal",
+      "count": 1
+    }
+  }
+}

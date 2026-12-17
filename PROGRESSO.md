@@ -3,13 +3,13 @@
 Última atualização: 2026-12-17. **Nada foi testado dentro do Minecraft ainda.**
 
 ```
-GERAL                  ██░░░░░░░░  ~26%
+GERAL                  ███░░░░░░░  ~33%
 
 Minério/Núcleo/Bloco   ████████░░   80%
 Ferramentas (3)        █████░░░░░   50%
-Armadura (4)           █████████░   90%
-Escudo                 ░░░░░░░░░░    0%
-Arco                   ░░░░░░░░░░    0%
+Armadura (4)           ██████████  100%  construída (teste pendente)
+Escudo                 ██████░░░░   60%
+Arco                   ██████░░░░   60%
 Criaturas (3)          ████░░░░░░   40%
 Diabo do Nether        ░░░░░░░░░░    0%
 Bioma/estruturas       ░░░░░░░░░░    0%
@@ -30,13 +30,18 @@ Empacotar/testar       ██░░░░░░░░   20%
 - Criaturas (Hoglin, Esqueleto, Golem Vulcanização): entidades com vida, ataque, imunidade ao fogo, resistência a repulsão,
   modelo próprio (caixas), textura procedural provisória, animação de andar, ovos de spawn. Golem e Esqueleto dropam
   Fragmento Vulcânico. Esqueleto atira flechas. Hoglin sem drop definido. **Sem spawn natural** (aguarda o bioma).
+- Escudo Infernal: durabilidade 1344, bloqueio via script (Resistência IV ao agachar segurando, gasta 1 de durabilidade por golpe),
+  vestível na mão secundária. Arco Infernal: durabilidade 1500, usa flechas comuns, reparo com Núcleo.
+  Ícones PROVISÓRIOS (não há referência do arco/escudo). Sem animação de puxar o arco nem modelo 3D.
+- Pack `Devil_Scripts_BP` separado (usa `@minecraft/server` 2.7.0, `min_engine_version` 1.21.114 conforme o Bedrock Wiki);
+  separado para que, se a versão não bater com o jogo, só ele falhe.
 - Imagens de referência aprovadas salvas em `referencias/`.
 
 ## Falta
-- Armadura: **testar no jogo** (capacete com chifres usa geometria própria `geometry.devil.armor.helmet`; se ficar invisível
+- Armadura: (construída) **testar no jogo** (capacete com chifres usa geometria própria `geometry.devil.armor.helmet`; se ficar invisível
   ou torto, trocar a geometria do attachable de volta para `geometry.humanoid.armor.helmet`);
   imunidade do item ao fogo (`minecraft:fire_resistant`, sintaxe não confirmada); resistência a repulsão não existe como componente de data-driven.
-- Escudo e Arco.
+- Escudo e Arco: referências visuais, modelo 3D, animação de puxar o arco.
 - Criaturas: modelos/texturas fiéis às referências (08, 09, 10), spawn natural, drop do Hoglin, comportamentos finais.
 - Diabo do Nether: 350 HP, 3 fases, 4 ataques, voo, teleporte, transformação.
 - Terras da Ruína, Castelo do Diabo, Arena.

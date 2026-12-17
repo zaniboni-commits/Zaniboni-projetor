@@ -1,0 +1,54 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "devil:arco_infernal",
+      "menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.bow"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "arco_infernal"
+      },
+      "minecraft:display_name": {
+        "value": "Arco Infernal"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:durability": {
+        "max_durability": 1500
+      },
+      "minecraft:enchantable": {
+        "value": 15,
+        "slot": "bow"
+      },
+      "minecraft:use_modifiers": {
+        "use_duration": 72000,
+        "movement_modifier": 0.35
+      },
+      "minecraft:shooter": {
+        "ammunition": [
+          {
+            "item": "minecraft:arrow",
+            "search_inventory": true,
+            "use_in_creative": true,
+            "use_offhand": true
+          }
+        ],
+        "max_draw_duration": 1.0,
+        "scale_power_by_draw_duration": true
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": [
+              "devil:nucleo_infernal"
+            ],
+            "repair_amount": "context.other->query.remaining_durability + 0.25 * context.other->query.max_durability"
+          }
+        ]
+      }
+    }
+  }
+}

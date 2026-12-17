@@ -15,3 +15,5 @@ entity.devil:esqueleto_vulcanizacao.name=Esqueleto Vulcanização
 item.spawn_egg.entity.devil:esqueleto_vulcanizacao.name=Spawn Esqueleto Vulcanização
 entity.devil:golem_vulcanizacao.name=Golem Vulcanização
 item.spawn_egg.entity.devil:golem_vulcanizacao.name=Spawn Golem Vulcanização
+item.devil:arco_infernal=Arco Infernal
+item.devil:escudo_infernal=Escudo Infernal

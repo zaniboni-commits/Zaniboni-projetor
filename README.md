@@ -7,13 +7,13 @@ Addon completo para **Minecraft Bedrock**: novas criaturas, equipamentos, minér
 ## 📊 Progresso
 
 ```
-GERAL                  ██░░░░░░░░  ~26%
+GERAL                  ███░░░░░░░  ~33%
 
 Minério/Núcleo/Bloco   ████████░░   80%
 Ferramentas (3)        █████░░░░░   50%
-Armadura (4)           █████████░   90%
-Escudo                 ░░░░░░░░░░    0%
-Arco                   ░░░░░░░░░░    0%
+Armadura (4)           ██████████  100%  construída (teste pendente)
+Escudo                 ██████░░░░   60%
+Arco                   ██████░░░░   60%
 Criaturas (3)          ████░░░░░░   40%
 Diabo do Nether        ░░░░░░░░░░    0%
 Bioma/estruturas       ░░░░░░░░░░    0%
@@ -29,11 +29,11 @@ Empacotar/testar       ██░░░░░░░░   20%
 - Espada, Machado e Picareta Infernais (valores e ícones provisórios)
 - Armadura Infernal: itens, receitas, +25% de proteção (25 pts) e durabilidade 2x Netherita e modelo vestido (attachables + texturas provisórias, capacete vestido com chifres em modelo 3D próprio, não testado)
 - Hoglin, Esqueleto e Golem Vulcanização: comportamento, modelo simples, textura provisória, animação de andar, drops (Fragmento Vulcânico) e ovos de spawn
+- Escudo Infernal (bloqueio por script: segurar + agachar) e Arco Infernal (usa flechas comuns); ícones provisórios
 - Nomes em pt_BR e en_US
 
 ### 🔲 Falta
-- Armadura: testar no jogo (principalmente o capacete com chifres)
-- Escudo e Arco
+- Escudo e Arco: modelos/animações finais (não há imagem de referência ainda)
 - Modelos/texturas finais das criaturas (os atuais são provisórios) e spawn nas Terras da Ruína
 - Diabo do Nether (350 HP, 3 fases, 4 ataques, voo, teleporte)
 - Terras da Ruína, Castelo do Diabo e Arena
@@ -44,6 +44,7 @@ Empacotar/testar       ██░░░░░░░░   20%
 ## 📁 Estrutura
 - `Devil_for_the_Nether/Devil_BP` — Behavior Pack
 - `Devil_for_the_Nether/Devil_RP` — Resource Pack
+- `Devil_for_the_Nether/Devil_Scripts_BP` — Scripts (escudo; depois o chefe). Pack separado
 - `referencias/` — imagens de referência aprovadas
 - [`PROGRESSO.md`](PROGRESSO.md) — detalhes do progresso
 - [`CONTINUAR.md`](CONTINUAR.md) — pendências e próximos passos

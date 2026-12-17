@@ -28,6 +28,12 @@
     },
     "fragmento_vulcanico": {
       "textures": "textures/items/fragmento_vulcanico"
+    },
+    "arco_infernal": {
+      "textures": "textures/items/arco_infernal"
+    },
+    "escudo_infernal": {
+      "textures": "textures/items/escudo_infernal"
     }
   }
 }

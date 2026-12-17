@@ -24,8 +24,10 @@
 
 - Hoglin, Esqueleto e Golem Vulcanização + Fragmento Vulcânico (modelos e texturas provisórios, sem spawn natural; use os ovos de spawn).
 
+- Escudo e Arco Infernais (provisórios). O bloqueio do escudo está em `Devil_Scripts_BP` (ative esse pack também).
+
 ## Ainda não existe
-Terras da Ruína, modelo da armadura vestida, escudo, arco, Diabo do Nether, história, animações e sons.
+Terras da Ruína, modelo da armadura vestida, Diabo do Nether, história, animações e sons.
 
 ## Instalação
 Compacte cada pasta (Devil_BP e Devil_RP) em .mcpack, ou coloque nas pastas development_behavior_packs / development_resource_packs. Ative os dois no mundo.

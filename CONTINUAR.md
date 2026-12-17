@@ -11,6 +11,10 @@ Referências visuais aprovadas em `referencias/` (não substituir). Ver `PROGRES
 4. Valores de dano/durabilidade das ferramentas estão ok? (provisórios)
 5. Texto da história e dos diálogos (precisa ser enviado; não foi recuperado).
 
+## Novo
+6. Enviar imagens de referência do **arco** e do **escudo** (não havia nenhuma; os ícones atuais são inventados por mim).
+7. O pack de scripts usa `@minecraft/server` 2.7.0; confirmar se a versão do jogo aceita.
+
 ## Próximos passos sugeridos
 1. Testar a v0.1.x no jogo (nomes, mineração, drop, geração no Nether, receitas, ferramentas).
 2. Armadura em 80%: itens, stats e modelo vestido (padrão) prontos. Capacete vestido com chifres feito (geometria própria, NÃO testada). Falta testar no jogo; se falhar, voltar o attachable do capacete para `geometry.humanoid.armor.helmet`.
