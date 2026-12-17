@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "Devil for the Nether",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "nucleo_infernal": {
+      "textures": "textures/items/nucleo_infernal"
+    }
+  }
+}

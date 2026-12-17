@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Devil for the Nether - Resources",
+    "description": "Texturas do Devil for the Nether (etapa inicial).",
+    "uuid": "051841cc-8c93-4897-bc65-1465b44ab6ac",
+    "version": [
+      0,
+      1,
+      1
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "635b03c0-3303-4aa0-8f99-9a331326dc0b",
+      "version": [
+        0,
+        1,
+        1
+      ]
+    }
+  ]
+}
