@@ -19,3 +19,6 @@ item.devil:arco_infernal=Arco Infernal
 item.devil:escudo_infernal=Escudo Infernal
 entity.devil:diabo_nether.name=Diabo do Nether
 item.spawn_egg.entity.devil:diabo_nether.name=Spawn Diabo do Nether
+
+item.devil:pergaminho_inicio=Carta do Pai
+item.devil:mapa_do_castelo=Mapa do Castelo

@@ -27,3 +27,11 @@ Referências visuais aprovadas em `referencias/` (não substituir). Ver `PROGRES
 ## Regras do projeto
 - Não substituir modelos/capacete/itens já aprovados.
 - Não declarar algo concluído sem verificar os arquivos e testar no Minecraft.
+
+
+## Atualização (17/12/2026, noite)
+- Criadas: `structures/devil/*.mcstructure`, `biomes/terras_da_ruina.biome.json`, `fogs/terras_da_ruina_fog.json`, `scripts/historia.js`.
+- Comandos de teste: `/scriptevent devil:guerreiro` e `devil:aldeao` (invoca NPCs), `devil:castelo` (teleporta ao castelo), `devil:reset`. Fluxo: carta -> guerreiro -> mapa -> portal -> castelo -> arena -> chefe.
+- Falas da história são RASCUNHO (objeto TEXTOS em historia.js). Enviar o texto original para substituir.
+- Riscos não testados: ordem dos índices do .mcstructure, formato do bioma/névoa na sua versão do jogo, se o Castelo é gerado em local de terreno válido no Nether, `structure load` com `tickingarea`.
+- Golem = arquivo "Molten Golem"; Esqueleto = "Lava Golem"; Hoglin = "Magma Boar" (Meshy).

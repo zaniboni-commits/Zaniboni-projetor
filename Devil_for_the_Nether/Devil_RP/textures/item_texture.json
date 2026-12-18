@@ -34,6 +34,12 @@
     },
     "escudo_infernal": {
       "textures": "textures/items/escudo_infernal"
+    },
+    "pergaminho_inicio": {
+      "textures": "textures/items/pergaminho_inicio"
+    },
+    "mapa_do_castelo": {
+      "textures": "textures/items/mapa_do_castelo"
     }
   }
 }
