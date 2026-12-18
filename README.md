@@ -7,19 +7,19 @@ Addon completo para **Minecraft Bedrock**: novas criaturas, equipamentos, minér
 ## 📊 Progresso
 
 ```
-GERAL                  ██████░░░░  ~62%
+GERAL                  ███████░░░  ~66%
 
 Minério/Núcleo/Bloco   ████████░░   80%
 Ferramentas (3)        █████░░░░░   50%
 Armadura (4)           ██████████  100%  construída (teste pendente)
 Escudo                 ██████░░░░   60%
 Arco                   ██████░░░░   60%
-Criaturas (3)          ███████░░░   70%
+Criaturas (3)          ████████░░   80%
 Diabo do Nether        ████████░░   80%
 Bioma/estruturas       ██████░░░░   60%
 História/diálogos      ████░░░░░░   40%
 Animações/sons         ███░░░░░░░   30%
-Empacotar/testar       ██░░░░░░░░   20%
+Empacotar/testar       ████░░░░░░   40%
 ```
 
 *Atualizado em 17/12/2026.*
@@ -37,7 +37,7 @@ Empacotar/testar       ██░░░░░░░░   20%
 
 ### 🔲 Falta
 - Escudo e Arco: modelos/animações finais (não há imagem de referência ainda)
-- Criaturas: spawn nas Terras da Ruína, animações próprias
+- Criaturas: animações próprias (spawn nas Terras da Ruína já configurado, não testado)
 - Diabo do Nether: animações de ataque, sons próprios, cutscene com câmera, arena e spawn (invocação)
 - Terras da Ruína, Castelo e Arena: refinar interiores, geração natural (hoje é por script) e testar
 - História: textos originais (os atuais são rascunho), cutscene, estruturas da aldeia
