@@ -42,17 +42,22 @@ function dar(player, id) {
 }
 
 // ===== Aldeia medieval (49x16x49): praça com poço, 6 casas; a casa do lado leste é a do guerreiro =====
+const DIST_ALDEIA = 1200;   // distância (em blocos, para o leste) entre o início e a aldeia
 function criarAldeia(p) {
   const d = p.dimension;
-  const cx = Math.floor(p.location.x) + 10, cy = Math.floor(p.location.y) - 4, cz = Math.floor(p.location.z) - 24;
-  p.sendMessage("§7Uma aldeia surge ao longe...");
-  const area = `${cx - 2} ${cy - 2} ${cz - 2} ${cx + 52} ${cy + 20} ${cz + 52}`;
-  d.runCommand(`tickingarea add ${area} devil_aldeia true`);
+  const cx = Math.floor(p.location.x) + DIST_ALDEIA, cz = Math.floor(p.location.z) - 24;
+  p.sendMessage(`§7Procure a aldeia a cerca de ${DIST_ALDEIA} blocos a leste daqui (coordenada X ${cx + 24}).`);
+  d.runCommand(`tickingarea add ${cx - 2} 0 ${cz - 2} ${cx + 52} 100 ${cz + 52} devil_aldeia true`);
   system.runTimeout(() => {
+    // altura do chão no centro da aldeia (a região está carregada pela área de carregamento)
+    let topo;
+    try { topo = d.getTopmostBlock({ x: cx + 24, z: cz + 24 }); } catch {}
+    const ty = topo ? topo.location.y : Math.floor(p.location.y) - 1;
+    const cy = ty - 3;   // a grama da estrutura fica em cy+3
     d.runCommand(`structure load devil:aldeia_medieval ${cx} ${cy} ${cz}`);
     world.setDynamicProperty("devil_aldeia", JSON.stringify({ x: cx, y: cy, z: cz, dim: d.id }));
     system.runTimeout(() => {
-      const g = cy + 4;   // um bloco acima da grama (grama em cy+3)
+      const g = cy + 4;
       const npc = (nome, tag, x, z) => {
         try { const e = d.spawnEntity("minecraft:villager_v2", { x: cx + x, y: g, z: cz + z }); e.nameTag = nome; e.addTag(tag); } catch {}
       };
@@ -60,9 +65,9 @@ function criarAldeia(p) {
       npc("Aldeão Assustado", TAG_ALDEAO, 28.5, 24.5);
       npc("Aldeã Assustada", TAG_ALDEAO, 20.5, 30.5);
       npc("Aldeão Assustado", TAG_ALDEAO, 24.5, 17.5);
-      p.sendMessage("§7Siga para o leste: o guerreiro sobrevivente está na casa do outro lado da praça.");
+      system.runTimeout(() => { try { d.runCommand("tickingarea remove devil_aldeia"); } catch {} }, 100);
     }, 40);
-  }, 60);
+  }, 80);
 }
 
 // Primeira vez no mundo: carta do pai
@@ -80,7 +85,11 @@ world.afterEvents.playerSpawn.subscribe((ev) => {
 // Uso dos itens da história
 world.afterEvents.itemUse.subscribe((ev) => {
   const p = ev.source, id = ev.itemStack?.typeId;
-  if (id === "devil:pergaminho_inicio") falar(p, TEXTOS.pergaminho);
+  if (id === "devil:pergaminho_inicio") {
+    const linhas = [...TEXTOS.pergaminho];
+    try { const a = JSON.parse(world.getDynamicProperty("devil_aldeia")); linhas.push(`§7(A aldeia fica perto de X ${a.x + 24}, Z ${a.z + 24}.)`); } catch {}
+    falar(p, linhas);
+  }
   if (id === "devil:mapa_do_castelo") {
     if (!prop(p, "devil_tem_mapa", false)) return;
     const d = p.getViewDirection(); const dx = Math.round(d.x), dz = Math.round(d.z);
