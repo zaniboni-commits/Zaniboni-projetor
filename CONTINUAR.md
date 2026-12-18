@@ -35,7 +35,8 @@ Referências visuais aprovadas em `referencias/` (não substituir). Ver `PROGRES
 - Falas da história são RASCUNHO (objeto TEXTOS em historia.js). Enviar o texto original para substituir.
 - Riscos não testados: ordem dos índices do .mcstructure, formato do bioma/névoa na sua versão do jogo, se o Castelo é gerado em local de terreno válido no Nether, `structure load` com `tickingarea`.
 - Golem = arquivo "Molten Golem"; Esqueleto = "Lava Golem"; Hoglin = "Magma Boar" (Meshy).
-- Adicionado `spawn_rules` dos 3 mobs (bioma Terras da Ruína) e o arquivo `Devil_for_the_Nether_v0.5.mcaddon` na raiz (instala os 3 packs; ative os três no mundo).
-- v0.5: aldeia medieval (`structures/devil/aldeia_medieval.mcstructure`, criada perto do jogador no primeiro spawn ou com `/scriptevent devil:aldeia`), NPCs nela, animações de criaturas (usam `variable.attack_time`, não testado).
-- v0.5: aldeia a 1200 blocos a leste (constante DIST_ALDEIA), altura do chão detectada com getTopmostBlock; a carta informa as coordenadas.
-- v0.5: história completa em rascunho (carta, Kaelen, aldeões por estágio, falas do Diabo, epílogo). Ver HISTORIA.md.
+- Adicionado `spawn_rules` dos 3 mobs (bioma Terras da Ruína) e o arquivo `Devil_for_the_Nether_v0.6.mcaddon` na raiz (instala os 3 packs; ative os três no mundo).
+- v0.6: aldeia medieval (`structures/devil/aldeia_medieval.mcstructure`, criada perto do jogador no primeiro spawn ou com `/scriptevent devil:aldeia`), NPCs nela, animações de criaturas (usam `variable.attack_time`, não testado).
+- v0.6: aldeia a 1200 blocos a leste (constante DIST_ALDEIA), altura do chão detectada com getTopmostBlock; a carta informa as coordenadas.
+- v0.6: história completa em rascunho (carta, Kaelen, aldeões por estágio, falas do Diabo, epílogo). Ver HISTORIA.md.
+- v0.6: moradores com nomes e falas próprias (pergunta opcional à Berta: agachar + interagir); ícones do arco e do escudo feitos das imagens de referência (referencias/12_arco.png, 13_escudo.png). Modelo 3D/animação de puxar o arco e o escudo na mão ainda não existem.

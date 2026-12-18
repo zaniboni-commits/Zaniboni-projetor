@@ -12,5 +12,7 @@
 5. Perto da **arena**, o Diabo surge, fala ("Outro Aldric...") e muda de fase com falas próprias.
 6. Ao morrer: epílogo, medalhão do pai com a mensagem final e título "A Ruína Silenciou". Kaelen e os aldeões passam a falar do desfecho.
 
+**Moradores (cada um com voz própria, 3 estágios de fala):** Hilda (padeira, "a vila anda quieta"), Osmar (conselheiro, "eu avisei que não daria certo"), Berta (lavradora, mãe de Tomás; o jogador pode **agachar e interagir** para perguntar o que aconteceu) e Joaquim (pastor, "tão jovens e se sacrificaram pela vila"). Seis jovens voluntários foram com Aldric e Kaelen; só Kaelen voltou.
+
 **Personagens:** Aldric (pai, ferreiro), Kaelen (guerreiro), aldeões, Diabo do Nether.
 **Lacuna deliberada:** o destino de Aldric é sugerido (morreu enfrentando o Diabo, deixou o medalhão) — troque se o seu roteiro original for outro.

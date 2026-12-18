@@ -8,8 +8,8 @@ GERAL                  ████████░░  ~74%
 Minério/Núcleo/Bloco   ████████░░   80%
 Ferramentas (3)        █████░░░░░   50%
 Armadura (4)           ██████████  100%  construída (teste pendente)
-Escudo                 ██████░░░░   60%
-Arco                   ██████░░░░   60%
+Escudo                 ███████░░░   70%
+Arco                   ███████░░░   70%
 Criaturas (3)          █████████░   90%
 Diabo do Nether        ████████░░   80%
 Bioma/estruturas       ██████░░░░   60%

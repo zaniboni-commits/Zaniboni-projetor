@@ -20,7 +20,8 @@ const TEXTOS = {
     "§c[Kaelen]§r Esses olhos... Você é o filho de Aldric. Eu sabia que você viria.",
     "§c[Kaelen]§r Seu pai e eu atravessamos o portal. As Terras da Ruína são um deserto de cinza e lava, cheio de criaturas vulcânicas.",
     "§c[Kaelen]§r No fim da estrada há um castelo negro. No trono, o Diabo. Ele nos esperava.",
-    "§c[Kaelen]§r Seu pai me empurrou de volta pelo portal e ficou para trás. Eu ouvi o grito dele... depois, o silêncio.",
+    "§c[Kaelen]§r Seis jovens da aldeia se ofereceram para vir conosco. Eram corajosos demais para a idade.",
+    "§c[Kaelen]§r Eles seguraram o portal para eu passar. Seu pai ficou com eles. Eu ouvi o grito dele... depois, o silêncio.",
     "§c[Kaelen]§r Eu não sei se ele vive. Só sei que o Diabo guarda o que roubou lá dentro.",
     "§c[Kaelen]§r Leve este mapa. Use-o perto do ponto onde quer abrir o portal. Ele vai se acender com o fogo do mapa.",
     "§c[Kaelen]§r Mate as criaturas vulcânicas, junte Fragmentos Vulcânicos e Núcleos Infernais, e forje armas e armadura. Boa sorte, filho de Aldric.",
@@ -35,23 +36,72 @@ const TEXTOS = {
     "§c[Kaelen]§r Seu pai ficaria orgulhoso. Foi ele quem acendeu a primeira chama contra aquele demônio.",
     "§c[Kaelen]§r A espada dele ainda está na forja. Cuide dela.",
   ],
-  // Aldeões (antes do mapa, depois do mapa e depois do chefe); uma fala por conversa, em rodízio
-  aldeaoAntes: [
-    "§e[Aldeão]§r Ouvimos rugidos vindos das ruínas toda noite. Ninguém dorme direito.",
-    "§e[Aldeã]§r Aldric era o melhor ferreiro que já tivemos. Agora a forja está fria.",
-    "§e[Aldeão]§r O guerreiro Kaelen voltou queimado e sem falar. Ele está na casa do outro lado da praça.",
-    "§e[Aldeã]§r As crianças dizem que as estrelas ficaram vermelhas depois do eclipse.",
-  ],
-  aldeaoMapa: [
-    "§e[Aldeão]§r Então vai mesmo atravessar o portal? Que a luz do poço te acompanhe.",
-    "§e[Aldeã]§r Se encontrar Aldric, diga que a aldeia ainda reza por ele.",
-    "§e[Aldeão]§r Dizem que o Diabo não pode ser derrotado... mas ninguém tentou com Núcleo Infernal.",
-  ],
-  aldeaoFinal: [
-    "§e[Aldeão]§r O céu voltou ao normal! É você, não é? O herói das ruínas!",
-    "§e[Aldeã]§r Vamos reabrir a forja de Aldric em sua honra.",
-    "§e[Aldeão]§r Nunca mais teremos medo do portal.",
-  ],
+  // Moradores: cada um tem voz própria e fala diferente antes do mapa, depois do mapa e depois do chefe.
+  // Contexto: junto com Aldric e Kaelen foram seis jovens voluntários da aldeia. Só Kaelen voltou.
+  moradores: {
+    m1: { nome: "Hilda, a padeira", cor: "§e",
+      antes: [
+        "Desde que eles foram, esta vila anda quieta. Até os galos pararam de cantar de manhã.",
+        "Todo dia eu assava treze pães. Agora asso sete, e metade sobra. Ninguém tem fome.",
+        "Eu deixo uma vela na janela toda noite. Aldric dizia que luz de padaria atrai viajante perdido.",
+      ],
+      mapa: [
+        "Então você vai mesmo atrás deles? Leve pão. Eu sei, eu sei, parece bobagem, mas ninguém enfrenta o diabo de barriga vazia.",
+        "Se cruzar com algum dos jovens... diga que a vila guardou o lugar deles na mesa.",
+      ],
+      final: [
+        "O sino da igreja tocou sozinho esta manhã. Disseram que foi o vento, mas eu sei que foi você.",
+        "Vou assar treze pães hoje. Pela primeira vez em meses, vão acabar.",
+      ] },
+    m2: { nome: "Osmar, o conselheiro", cor: "§6",
+      antes: [
+        "Eu avisei a eles que não daria certo. Eu disse no conselho: \"Não se mexe em ruína antiga\". Ninguém ouviu.",
+        "Chamaram de covarde quem votou contra a expedição. Agora a cadeira de Aldric está vazia na mesa do conselho.",
+        "Não me orgulho de ter razão. Preferia ter errado e ver os seis jovens voltando pela estrada.",
+      ],
+      mapa: [
+        "Você tem o teimoso do seu pai no sangue. Vá, mas volte inteiro. A vila já enterrou gente demais em memória.",
+        "Quando o mapa queimar, o portal vai abrir. Não olhe para dentro por muito tempo. O fogo de lá chama a gente pelo nome.",
+      ],
+      final: [
+        "Eu errei em duvidar. Vou dizer isso em voz alta na próxima reunião do conselho.",
+        "A expedição de Aldric não foi em vão. Vamos escrever o nome dos seis na pedra da praça.",
+      ] },
+    m3: { nome: "Berta, a lavradora", cor: "§a",
+      antes: [
+        "Meu filho Tomás... ele nunca me escuta. Falei: \"Fica na roça!\" Mas ele quis ir junto de Aldric.",
+        "Plantei a horta dele de novo ontem. Sei que é tolice. Mas se ele voltar, quero que encontre a terra pronta.",
+      ],
+      mapa: [
+        "Tomás tem uma marca de queimadura no braço esquerdo, de quando era criança. Se você o vir... diga que a mãe perdoa tudo.",
+        "Você tem o mesmo olhar de Tomás antes de partir. Isso me assusta e me conforta.",
+      ],
+      final: [
+        "Ele não voltou, eu sei. Mas ouvi dizer que o castelo caiu. Se ele estava lá, descansou em paz.",
+        "Vou plantar um pé de macieira na horta dele. Cada maçã será uma lembrança.",
+      ],
+      // Resposta quando o jogador pergunta o que aconteceu (agachado + interagir)
+      pergunta: [
+        "Você quer mesmo saber? Foi há três luas, depois do eclipse. Aldric reuniu seis jovens na praça e disse que alguém precisava fechar aquele portal.",
+        "Tomás era o mais novo. Tinha dezesseis anos. Saiu de manhã sem tomar o café que eu fiz, só levando uma espada de madeira.",
+        "Kaelen voltou sozinho, de noite, com as mãos queimadas. Só disse: \"Eles seguraram o portal para eu passar.\" E desmaiou.",
+        "Desde então, eu não sei se choro ou se espero. Escolhi esperar. É o que uma mãe sabe fazer.",
+      ] },
+    m4: { nome: "Joaquim, o pastor", cor: "§b",
+      antes: [
+        "Eles eram tão jovens e mesmo assim se sacrificaram pela vila. Eu, velho, fiquei aqui cuidando das ovelhas.",
+        "As ovelhas não se aproximam das ruínas há semanas. Dizem que o ar de lá tem gosto de enxofre.",
+        "Ontem de noite vi um brilho vermelho atrás da colina. Não sei se era o portal ou meus olhos já enganando.",
+      ],
+      mapa: [
+        "Se for passar pelas colinas, tome cuidado com as esferas de fogo. Já vi ovelha virar carvão em segundos.",
+        "Eu entregaria meu cajado a você, mas ele não ajuda contra demônio. Leve a minha bênção, então.",
+      ],
+      final: [
+        "As ovelhas voltaram a pastar perto das ruínas! O ar está limpo de novo.",
+        "Eu contarei a história dos seis a todos os pastores do vale. Eles serão lenda.",
+      ] },
+  },
   portalAberto: "§6O mapa queima em suas mãos e o portal se acende. O ar queima.",
   castelo: [
     "§7As Terras da Ruína...",
@@ -106,13 +156,14 @@ function criarAldeia(p) {
     world.setDynamicProperty("devil_aldeia", JSON.stringify({ x: cx, y: cy, z: cz, dim: d.id }));
     system.runTimeout(() => {
       const g = cy + 4;
-      const npc = (nome, tag, x, z) => {
-        try { const e = d.spawnEntity("minecraft:villager_v2", { x: cx + x, y: g, z: cz + z }); e.nameTag = nome; e.addTag(tag); } catch {}
+      const npc = (nome, tag, x, z, extra) => {
+        try { const e = d.spawnEntity("minecraft:villager_v2", { x: cx + x, y: g, z: cz + z }); e.nameTag = nome; e.addTag(tag); if (extra) e.addTag(extra); } catch {}
       };
       npc("Guerreiro Sobrevivente", TAG_GUERREIRO, 42.5, 23.5);
-      npc("Aldeão Assustado", TAG_ALDEAO, 28.5, 24.5);
-      npc("Aldeã Assustada", TAG_ALDEAO, 20.5, 30.5);
-      npc("Aldeão Assustado", TAG_ALDEAO, 24.5, 17.5);
+      npc("Hilda, a padeira", TAG_ALDEAO, 28.5, 24.5, "devil_m1");
+      npc("Osmar, o conselheiro", TAG_ALDEAO, 20.5, 30.5, "devil_m2");
+      npc("Berta, a lavradora", TAG_ALDEAO, 24.5, 17.5, "devil_m3");
+      npc("Joaquim, o pastor", TAG_ALDEAO, 30.5, 28.5, "devil_m4");
       system.runTimeout(() => { try { d.runCommand("tickingarea remove devil_aldeia"); } catch {} }, 100);
     }, 40);
   }, 80);
@@ -157,7 +208,7 @@ system.afterEvents.scriptEventReceive.subscribe((ev) => {
     e.nameTag = "Guerreiro Sobrevivente"; e.addTag(TAG_GUERREIRO);
   } else if (ev.id === "devil:aldeao" && src) {
     const e = src.dimension.spawnEntity("minecraft:villager_v2", src.location);
-    e.nameTag = "Aldeão Assustado"; e.addTag(TAG_ALDEAO);
+    e.nameTag = "Berta, a lavradora"; e.addTag(TAG_ALDEAO); e.addTag("devil_m3");
   } else if (ev.id === "devil:castelo" && src) irParaCastelo(src);
   else if (ev.id === "devil:aldeia" && src) criarAldeia(src);
   else if (ev.id === "devil:reset") {
@@ -168,8 +219,8 @@ system.afterEvents.scriptEventReceive.subscribe((ev) => {
 });
 
 const fim = () => world.getDynamicProperty("devil_boss_morto") === true;
-function proxima(p, lista) {
-  const i = Number(prop(p, "devil_idx", 0)); p.setDynamicProperty("devil_idx", i + 1);
+function proxima(p, lista, chave) {
+  const k = "devil_idx_" + chave, i = Number(prop(p, k, 0)); p.setDynamicProperty(k, i + 1);
   return lista[i % lista.length];
 }
 world.beforeEvents.playerInteractWithEntity.subscribe((ev) => {
@@ -186,8 +237,13 @@ world.beforeEvents.playerInteractWithEntity.subscribe((ev) => {
   } else if (t.hasTag(TAG_ALDEAO)) {
     ev.cancel = true;
     system.run(() => {
-      const lista = fim() ? TEXTOS.aldeaoFinal : prop(p, "devil_tem_mapa", false) ? TEXTOS.aldeaoMapa : TEXTOS.aldeaoAntes;
-      p.sendMessage(proxima(p, lista));
+      const id = ["m1", "m2", "m3", "m4"].find((k) => t.hasTag("devil_" + k)) ?? "m1";
+      const m = TEXTOS.moradores[id];
+      // Escolha do jogador: agachado + interagir = "perguntar o que aconteceu"
+      if (p.isSneaking && m.pergunta) return falar(p, m.pergunta.map((l) => `${m.cor}[${m.nome}]§r ${l}`));
+      const lista = fim() ? m.final : prop(p, "devil_tem_mapa", false) ? m.mapa : m.antes;
+      p.sendMessage(`${m.cor}[${m.nome}]§r ${proxima(p, lista, id)}`);
+      if (m.pergunta && !p.isSneaking) system.runTimeout(() => p.sendMessage("§8(Agache-se e fale com ela de novo para perguntar o que aconteceu.)"), 20);
     });
   }
 });
