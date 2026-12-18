@@ -1,0 +1,11 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": { "identifier": "devil:terras_da_ruina_fog" },
+    "distance": {
+      "air": { "fog_start": 8, "fog_end": 70, "fog_color": "#3a0a05", "render_distance_type": "fixed" },
+      "water": { "fog_start": 0, "fog_end": 4, "fog_color": "#ff3a00", "render_distance_type": "fixed" },
+      "lava": { "fog_start": 0, "fog_end": 2, "fog_color": "#ff4a00", "render_distance_type": "fixed" }
+    }
+  }
+}

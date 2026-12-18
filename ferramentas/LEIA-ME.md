@@ -2,6 +2,8 @@
 
 Usadas para o Diabo do Nether (arquivo "Infernal_Horned_Colossus ... reduced.glb", cerca de 28 MB, NAO incluido no repositorio).
 
+Para Golem, Esqueleto e Hoglin: `glb_para_voxels.py <pasta> modelo.glb saida.npz <altura>` (altura em unidades: Golem 44, Esqueleto 32, Hoglin 24) e depois `voxels_para_mob.py <golem|esqueleto|javali> saida.npz <Devil_RP> <previa>`. Nos arquivos da Meshy: "Molten Golem" = Golem, "Lava Golem" = Esqueleto, "Magma Boar" = Hoglin.
+
 1. `python3 glb_para_voxels.py <pasta_das_ferramentas> modelo.glb saida_voxels.npz`
    Le a malha (inclusive dados intercalados), amostra a superficie, copia a cor da textura base e gera voxels de 1 unidade
    (57 unidades de altura). Preenche o interior.

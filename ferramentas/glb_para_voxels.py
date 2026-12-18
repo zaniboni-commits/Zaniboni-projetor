@@ -12,7 +12,8 @@ acc=j['accessors'][j['meshes'][0]['primitives'][0]['indices']]; bv=j['bufferView
 idx=np.frombuffer(b,dtype=np.uint32,count=acc['count'],offset=bin0+bv.get('byteOffset',0)+acc.get('byteOffset',0)).reshape(-1,3)
 tex=np.array(img); TH,TW=tex.shape[:2]
 # ---- transformação: glTF -> modelo Bedrock (x, y, -z), pés em y=0 e z=0
-S=57.0/(pos[:,1].max()-pos[:,1].min()); ymin=pos[:,1].min()
+ALT=float(sys.argv[4]) if len(sys.argv)>4 else 57.0
+S=ALT/(pos[:,1].max()-pos[:,1].min()); ymin=pos[:,1].min()
 foot=pos[pos[:,1]<ymin+0.05]; zf=foot[:,2].mean(); xf=0.0
 M=np.stack([(pos[:,0]-xf)*S,(pos[:,1]-ymin)*S,-(pos[:,2]-zf)*S],1)
 print('escala',round(S,2),'modelo min',M.min(0).round(1),'max',M.max(0).round(1))

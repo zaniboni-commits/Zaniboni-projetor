@@ -1,0 +1,37 @@
+{
+  "format_version": "1.21.100",
+  "minecraft:biome": {
+    "description": { "identifier": "devil:terras_da_ruina" },
+    "components": {
+      "minecraft:climate": {
+        "temperature": 2.0,
+        "downfall": 0.0,
+        "snow_accumulation": [0.0, 0.0],
+        "ash": 0.05
+      },
+      "minecraft:overworld_height": { "noise_type": "default" },
+      "minecraft:surface_builder": {
+        "builder": {
+          "type": "minecraft:capped",
+          "floor_materials": ["minecraft:blackstone", "minecraft:blackstone", "minecraft:basalt"],
+          "ceiling_materials": ["minecraft:netherrack"],
+          "foundation_material": "minecraft:netherrack",
+          "sea_material": "minecraft:lava",
+          "beach_material": "minecraft:blackstone"
+        }
+      },
+      "minecraft:replace_biomes": {
+        "replacements": [
+          {
+            "dimension": "minecraft:nether",
+            "targets": ["minecraft:hell"],
+            "amount": 0.35,
+            "noise_frequency_scale": 0.006
+          }
+        ]
+      },
+      "minecraft:fog_appearance": { "fog_identifier": "devil:terras_da_ruina_fog" },
+      "minecraft:tags": { "tags": ["nether", "devil_terras_da_ruina"] }
+    }
+  }
+}
