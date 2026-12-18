@@ -5,25 +5,73 @@ import { world, system, ItemStack } from "@minecraft/server";
 
 const TEXTOS = {
   tituloInicio: "A Aldeia Esquecida",
+  subtituloInicio: "Seu pai não voltou do Nether",
+  // Carta deixada pelo pai (lida com o item Carta do Pai)
   pergaminho: [
-    "§6Carta do pai§r: \"Filho, se você lê isto, eu não voltei.\"",
-    "\"Os portões do Nether se abriram depois do eclipse. Algo vive nas Terras da Ruína.\"",
-    "\"Procure o guerreiro sobrevivente. Ele guarda o mapa do castelo.\"",
+    "§6Carta de Aldric, o ferreiro§r",
+    "\"Meu filho, se você lê isto, é porque eu não voltei.\"",
+    "\"Na noite do eclipse, um portal se abriu nas ruínas além da aldeia. De lá veio um rugido que fez as vacas fugirem e os homens calarem.\"",
+    "\"Os aldeões dizem que um demônio chamado o Diabo do Nether tomou as Terras da Ruína e quer o fogo de todos os mundos.\"",
+    "\"Eu forjei uma lâmina com o Núcleo Infernal e fui atrás dele com Kaelen, o guerreiro.\"",
+    "\"Procure Kaelen. Ele sabe o que aconteceu. Perdoe-me por ter ido sem me despedir.\"",
   ],
+  // Kaelen, o guerreiro sobrevivente (primeira conversa: entrega o mapa)
   guerreiro: [
-    "§c[Guerreiro]§r Você tem os olhos do seu pai...",
-    "§c[Guerreiro]§r Ele enfrentou o Diabo do Nether e não voltou. Eu escapei por pouco.",
-    "§c[Guerreiro]§r Leve este mapa. Use-o para abrir o portal. Que o fogo não te alcance.",
+    "§c[Kaelen]§r Esses olhos... Você é o filho de Aldric. Eu sabia que você viria.",
+    "§c[Kaelen]§r Seu pai e eu atravessamos o portal. As Terras da Ruína são um deserto de cinza e lava, cheio de criaturas vulcânicas.",
+    "§c[Kaelen]§r No fim da estrada há um castelo negro. No trono, o Diabo. Ele nos esperava.",
+    "§c[Kaelen]§r Seu pai me empurrou de volta pelo portal e ficou para trás. Eu ouvi o grito dele... depois, o silêncio.",
+    "§c[Kaelen]§r Eu não sei se ele vive. Só sei que o Diabo guarda o que roubou lá dentro.",
+    "§c[Kaelen]§r Leve este mapa. Use-o perto do ponto onde quer abrir o portal. Ele vai se acender com o fogo do mapa.",
+    "§c[Kaelen]§r Mate as criaturas vulcânicas, junte Fragmentos Vulcânicos e Núcleos Infernais, e forje armas e armadura. Boa sorte, filho de Aldric.",
   ],
-  guerreiroDepois: ["§c[Guerreiro]§r O mapa mostra o caminho. Use-o perto do portal que você quer abrir."],
-  aldeao: [
-    "§e[Aldeão]§r Ouvimos rugidos vindo do portal... estamos com medo.",
-    "§e[Aldeão]§r Dizem que há um castelo no meio da ruína, e um demônio no trono.",
-    "§e[Aldeão]§r Por favor, traga o seu pai de volta... ou o que restou dele.",
+  guerreiroDepois: [
+    "§c[Kaelen]§r Forje armas e armadura com o Núcleo Infernal antes de atravessar. O Diabo muda de forma quando fica ferido.",
+    "§c[Kaelen]§r Quando ele voar, fique perto do chão. Quando ele erguer o punho, afaste-se: o impacto queima tudo em volta.",
+    "§c[Kaelen]§r O escudo de Núcleo Infernal segura o raio dele, mas só se você estiver agachado.",
   ],
-  portalAberto: "§6O portal se acende. O ar queima.",
-  castelo: "§cAs Terras da Ruína... o Castelo do Diabo se ergue à frente.",
-  arena: "§4Você pisa na arena. Não há volta.",
+  guerreiroFinal: [
+    "§c[Kaelen]§r Você conseguiu... O Diabo caiu. A aldeia vai poder respirar de novo.",
+    "§c[Kaelen]§r Seu pai ficaria orgulhoso. Foi ele quem acendeu a primeira chama contra aquele demônio.",
+    "§c[Kaelen]§r A espada dele ainda está na forja. Cuide dela.",
+  ],
+  // Aldeões (antes do mapa, depois do mapa e depois do chefe); uma fala por conversa, em rodízio
+  aldeaoAntes: [
+    "§e[Aldeão]§r Ouvimos rugidos vindos das ruínas toda noite. Ninguém dorme direito.",
+    "§e[Aldeã]§r Aldric era o melhor ferreiro que já tivemos. Agora a forja está fria.",
+    "§e[Aldeão]§r O guerreiro Kaelen voltou queimado e sem falar. Ele está na casa do outro lado da praça.",
+    "§e[Aldeã]§r As crianças dizem que as estrelas ficaram vermelhas depois do eclipse.",
+  ],
+  aldeaoMapa: [
+    "§e[Aldeão]§r Então vai mesmo atravessar o portal? Que a luz do poço te acompanhe.",
+    "§e[Aldeã]§r Se encontrar Aldric, diga que a aldeia ainda reza por ele.",
+    "§e[Aldeão]§r Dizem que o Diabo não pode ser derrotado... mas ninguém tentou com Núcleo Infernal.",
+  ],
+  aldeaoFinal: [
+    "§e[Aldeão]§r O céu voltou ao normal! É você, não é? O herói das ruínas!",
+    "§e[Aldeã]§r Vamos reabrir a forja de Aldric em sua honra.",
+    "§e[Aldeão]§r Nunca mais teremos medo do portal.",
+  ],
+  portalAberto: "§6O mapa queima em suas mãos e o portal se acende. O ar queima.",
+  castelo: [
+    "§7As Terras da Ruína...",
+    "§cO chão é blackstone fumegante e o céu é um teto de lava e fumaça.",
+    "§cÀ frente, o Castelo do Diabo se ergue sobre o fosso de lava. A arena fica atrás dele, a leste.",
+  ],
+  arena: "§4Você pisa na arena. Um calor insuportável sobe do chão.",
+  // Falas do Diabo durante a luta
+  diaboIntro: "§4[Diabo do Nether]§r Outro Aldric... O sangue dele ainda queima em minhas mãos.",
+  diaboFase2: "§4[Diabo do Nether]§r Você me fere... Então verá o que é o inferno de verdade!",
+  diaboFase3: "§4[Diabo do Nether]§r EU SOU O FOGO! QUEIME COM ELE!",
+  // Desfecho
+  epilogo: [
+    "§6O Diabo cai de joelhos e o castelo estremece.",
+    "§4[Diabo do Nether]§r Aldric... não foi o primeiro... nem... será o último...",
+    "§7Entre as cinzas do trono, você encontra o medalhão de seu pai.",
+    "§aDentro dele: \"Estou orgulhoso de você, meu filho. O fogo agora é seu.\"",
+    "§6O portal da ruína se aquieta. A aldeia está a salvo. §e(Fim da história)",
+  ],
+  tituloFim: "A Ruína Silenciou",
 };
 // Locais no Nether
 const CASTELO = { x: 2000, y: 60, z: 2000 };      // canto da estrutura (45x40x45)
@@ -76,7 +124,7 @@ world.afterEvents.playerSpawn.subscribe((ev) => {
   ev.player.setDynamicProperty("devil_inicio", true);
   dar(ev.player, "devil:pergaminho_inicio");
   system.runTimeout(() => {
-    try { ev.player.onScreenDisplay.setTitle(TEXTOS.tituloInicio); } catch {}
+    try { ev.player.onScreenDisplay.setTitle(TEXTOS.tituloInicio, { subtitle: TEXTOS.subtituloInicio, fadeInDuration: 10, stayDuration: 80, fadeOutDuration: 20 }); } catch {}
     ev.player.sendMessage("§7Você recebeu a carta do seu pai. Use-a (botão de usar) para lê-la.");
   }, 40);
   system.runTimeout(() => { if (world.getDynamicProperty("devil_aldeia") === undefined) criarAldeia(ev.player); }, 200);
@@ -114,24 +162,52 @@ system.afterEvents.scriptEventReceive.subscribe((ev) => {
   else if (ev.id === "devil:aldeia" && src) criarAldeia(src);
   else if (ev.id === "devil:reset") {
     world.setDynamicProperty("devil_aldeia", undefined);
-    world.setDynamicProperty("devil_boss_ok", false); world.setDynamicProperty("devil_castelo_ok", false);
+    world.setDynamicProperty("devil_boss_ok", false); world.setDynamicProperty("devil_castelo_ok", false); world.setDynamicProperty("devil_boss_morto", false);
     if (src) src.sendMessage("§7História reiniciada (castelo e chefe poderão ser gerados de novo).");
   }
 });
 
+const fim = () => world.getDynamicProperty("devil_boss_morto") === true;
+function proxima(p, lista) {
+  const i = Number(prop(p, "devil_idx", 0)); p.setDynamicProperty("devil_idx", i + 1);
+  return lista[i % lista.length];
+}
 world.beforeEvents.playerInteractWithEntity.subscribe((ev) => {
   const t = ev.target, p = ev.player;
   if (t.hasTag(TAG_GUERREIRO)) {
     ev.cancel = true;
     system.run(() => {
+      if (fim()) return falar(p, TEXTOS.guerreiroFinal);
       if (!prop(p, "devil_tem_mapa", false)) {
         p.setDynamicProperty("devil_tem_mapa", true); falar(p, TEXTOS.guerreiro);
-        system.runTimeout(() => dar(p, "devil:mapa_do_castelo"), 150);
+        system.runTimeout(() => { dar(p, "devil:mapa_do_castelo"); p.sendMessage("§7Você recebeu o Mapa do Castelo."); }, TEXTOS.guerreiro.length * 50 + 20);
       } else falar(p, TEXTOS.guerreiroDepois);
     });
   } else if (t.hasTag(TAG_ALDEAO)) {
-    ev.cancel = true; system.run(() => falar(p, TEXTOS.aldeao));
+    ev.cancel = true;
+    system.run(() => {
+      const lista = fim() ? TEXTOS.aldeaoFinal : prop(p, "devil_tem_mapa", false) ? TEXTOS.aldeaoMapa : TEXTOS.aldeaoAntes;
+      p.sendMessage(proxima(p, lista));
+    });
   }
+});
+
+// Falas do Diabo e desfecho
+try {
+  world.afterEvents.dataDrivenEntityTrigger?.subscribe((ev) => {
+    if (ev.entity?.typeId !== "devil:diabo_nether") return;
+    const msg = ev.eventId === "devil:fase_2" ? TEXTOS.diaboFase2 : ev.eventId === "devil:fase_3" ? TEXTOS.diaboFase3 : undefined;
+    if (msg) for (const p of ev.entity.dimension.getPlayers({ location: ev.entity.location, maxDistance: 64 })) p.sendMessage(msg);
+  });
+} catch {}
+world.afterEvents.entityDie.subscribe((ev) => {
+  if (ev.deadEntity.typeId !== "devil:diabo_nether") return;
+  world.setDynamicProperty("devil_boss_morto", true);
+  const ps = ev.deadEntity.dimension.getPlayers({ location: ev.deadEntity.location, maxDistance: 64 });
+  system.runTimeout(() => {
+    ps.forEach((p) => { try { p.onScreenDisplay.setTitle(TEXTOS.tituloFim); } catch {} });
+    TEXTOS.epilogo.forEach((l, i) => system.runTimeout(() => ps.forEach((p) => p.sendMessage(l)), 60 + i * 70));
+  }, 100);
 });
 
 // Gera o castelo/arena no Nether (uma vez) e leva o jogador
@@ -143,7 +219,7 @@ function irParaCastelo(p) {
     n.runCommand(`fill ${cx - 3} ${cy - 1} ${cz - 3} ${cx + 3} ${cy - 1} ${cz + 3} blackstone`);
     n.runCommand(`fill ${cx - 3} ${cy} ${cz - 3} ${cx + 3} ${cy + 3} ${cz + 3} air`);
     p.teleport(CHEGADA, { dimension: n });
-    p.sendMessage(TEXTOS.castelo);
+    falar(p, TEXTOS.castelo);
   };
   if (pronto) return levar();
   p.sendMessage("§7Carregando as Terras da Ruína...");
@@ -169,7 +245,7 @@ system.runInterval(() => {
       const dx = p.location.x - ARENA_CENTRO.x, dz = p.location.z - ARENA_CENTRO.z, dy = p.location.y - ARENA_CENTRO.y;
       if (Math.hypot(dx, dz) < 20 && Math.abs(dy) < 8) {
         world.setDynamicProperty("devil_boss_ok", true);
-        p.sendMessage(TEXTOS.arena);
+        p.sendMessage(TEXTOS.arena); system.runTimeout(() => p.sendMessage(TEXTOS.diaboIntro), 60);
         try { nether().spawnEntity("devil:diabo_nether", { x: ARENA_CENTRO.x, y: ARENA_CENTRO.y, z: ARENA_CENTRO.z }); } catch (e) { p.sendMessage("§cFalha ao invocar o chefe: " + e); }
       }
     }

@@ -3,7 +3,7 @@
 Última atualização: 2026-12-17. **Nada foi testado dentro do Minecraft ainda.**
 
 ```
-GERAL                  ███████░░░  ~70%
+GERAL                  ████████░░  ~74%
 
 Minério/Núcleo/Bloco   ████████░░   80%
 Ferramentas (3)        █████░░░░░   50%
@@ -13,7 +13,7 @@ Arco                   ██████░░░░   60%
 Criaturas (3)          █████████░   90%
 Diabo do Nether        ████████░░   80%
 Bioma/estruturas       ██████░░░░   60%
-História/diálogos      █████░░░░░   50%
+História/diálogos      ███████░░░   70%
 Animações/sons         ███░░░░░░░   30%
 Empacotar/testar       ████░░░░░░   40%
 ```
