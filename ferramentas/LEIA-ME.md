@@ -13,3 +13,5 @@ Para Golem, Esqueleto e Hoglin: `glb_para_voxels.py <pasta> modelo.glb saida.npz
 
 Requer Python com numpy e Pillow. Os limiares de parte do corpo (cabeca, bracos, pernas, cauda) estao no inicio do passo 2
 e foram ajustados para o Diabo; outras criaturas precisam de outros limiares e pivos.
+
+Musica: `python3 gerar_musica.py <pasta_wav> <Devil_RP/sounds/music>` sintetiza as duas faixas (ruina e diabo) com numpy e converte para OGG com ffmpeg. Sao faixas geradas por codigo (simples); podem ser trocadas por qualquer .ogg com o mesmo nome.

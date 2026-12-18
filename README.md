@@ -7,7 +7,7 @@ Addon completo para **Minecraft Bedrock**: novas criaturas, equipamentos, minér
 ## 📊 Progresso
 
 ```
-GERAL                  ████████░░  ~74%
+GERAL                  ████████░░  ~78%
 
 Minério/Núcleo/Bloco   ████████░░   80%
 Ferramentas (3)        █████░░░░░   50%
@@ -18,7 +18,7 @@ Criaturas (3)          █████████░   90%
 Diabo do Nether        ████████░░   80%
 Bioma/estruturas       ██████░░░░   60%
 História/diálogos      ███████░░░   70%
-Animações/sons         ███░░░░░░░   30%
+Animações/sons         █████░░░░░   50%
 Empacotar/testar       ████░░░░░░   40%
 ```
 
@@ -34,6 +34,7 @@ Empacotar/testar       ████░░░░░░   40%
 - Estruturas geradas (`.mcstructure`): Castelo do Diabo, Arena e Portal; bioma Terras da Ruína com névoa
 - Aldeia medieval (estrutura com praça, poço e 6 casas) criada ao entrar no mundo; animações próprias de andar e atacar para as 3 criaturas (não testadas)
 - História (rascunho): Carta do Pai, Guerreiro Sobrevivente, Mapa do Castelo (abre o portal), viagem ao castelo, chefe invocado na arena
+- Música: 2 faixas (Terras da Ruína e luta contra o Diabo), com opção de desligar (`/scriptevent devil:musica`)
 - Nomes em pt_BR e en_US
 
 ### 🔲 Falta

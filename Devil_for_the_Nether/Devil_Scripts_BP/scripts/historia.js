@@ -177,6 +177,7 @@ world.afterEvents.playerSpawn.subscribe((ev) => {
   system.runTimeout(() => {
     try { ev.player.onScreenDisplay.setTitle(TEXTOS.tituloInicio, { subtitle: TEXTOS.subtituloInicio, fadeInDuration: 10, stayDuration: 80, fadeOutDuration: 20 }); } catch {}
     ev.player.sendMessage("§7Você recebeu a carta do seu pai. Use-a (botão de usar) para lê-la.");
+    ev.player.sendMessage("§8A música do mod toca no castelo e na luta. Para ligar/desligar: /scriptevent devil:musica");
   }, 40);
   system.runTimeout(() => { if (world.getDynamicProperty("devil_aldeia") === undefined) criarAldeia(ev.player); }, 200);
 });
