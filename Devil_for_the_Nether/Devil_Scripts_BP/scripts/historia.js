@@ -41,6 +41,30 @@ function dar(player, id) {
   try { player.getComponent("minecraft:inventory").container.addItem(new ItemStack(id, 1)); } catch {}
 }
 
+// ===== Aldeia medieval (49x16x49): praça com poço, 6 casas; a casa do lado leste é a do guerreiro =====
+function criarAldeia(p) {
+  const d = p.dimension;
+  const cx = Math.floor(p.location.x) + 10, cy = Math.floor(p.location.y) - 4, cz = Math.floor(p.location.z) - 24;
+  p.sendMessage("§7Uma aldeia surge ao longe...");
+  const area = `${cx - 2} ${cy - 2} ${cz - 2} ${cx + 52} ${cy + 20} ${cz + 52}`;
+  d.runCommand(`tickingarea add ${area} devil_aldeia true`);
+  system.runTimeout(() => {
+    d.runCommand(`structure load devil:aldeia_medieval ${cx} ${cy} ${cz}`);
+    world.setDynamicProperty("devil_aldeia", JSON.stringify({ x: cx, y: cy, z: cz, dim: d.id }));
+    system.runTimeout(() => {
+      const g = cy + 4;   // um bloco acima da grama (grama em cy+3)
+      const npc = (nome, tag, x, z) => {
+        try { const e = d.spawnEntity("minecraft:villager_v2", { x: cx + x, y: g, z: cz + z }); e.nameTag = nome; e.addTag(tag); } catch {}
+      };
+      npc("Guerreiro Sobrevivente", TAG_GUERREIRO, 42.5, 23.5);
+      npc("Aldeão Assustado", TAG_ALDEAO, 28.5, 24.5);
+      npc("Aldeã Assustada", TAG_ALDEAO, 20.5, 30.5);
+      npc("Aldeão Assustado", TAG_ALDEAO, 24.5, 17.5);
+      p.sendMessage("§7Siga para o leste: o guerreiro sobrevivente está na casa do outro lado da praça.");
+    }, 40);
+  }, 60);
+}
+
 // Primeira vez no mundo: carta do pai
 world.afterEvents.playerSpawn.subscribe((ev) => {
   if (!ev.initialSpawn || prop(ev.player, "devil_inicio", false)) return;
@@ -50,6 +74,7 @@ world.afterEvents.playerSpawn.subscribe((ev) => {
     try { ev.player.onScreenDisplay.setTitle(TEXTOS.tituloInicio); } catch {}
     ev.player.sendMessage("§7Você recebeu a carta do seu pai. Use-a (botão de usar) para lê-la.");
   }, 40);
+  system.runTimeout(() => { if (world.getDynamicProperty("devil_aldeia") === undefined) criarAldeia(ev.player); }, 200);
 });
 
 // Uso dos itens da história
@@ -77,7 +102,9 @@ system.afterEvents.scriptEventReceive.subscribe((ev) => {
     const e = src.dimension.spawnEntity("minecraft:villager_v2", src.location);
     e.nameTag = "Aldeão Assustado"; e.addTag(TAG_ALDEAO);
   } else if (ev.id === "devil:castelo" && src) irParaCastelo(src);
+  else if (ev.id === "devil:aldeia" && src) criarAldeia(src);
   else if (ev.id === "devil:reset") {
+    world.setDynamicProperty("devil_aldeia", undefined);
     world.setDynamicProperty("devil_boss_ok", false); world.setDynamicProperty("devil_castelo_ok", false);
     if (src) src.sendMessage("§7História reiniciada (castelo e chefe poderão ser gerados de novo).");
   }

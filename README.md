@@ -7,17 +7,17 @@ Addon completo para **Minecraft Bedrock**: novas criaturas, equipamentos, minér
 ## 📊 Progresso
 
 ```
-GERAL                  ███████░░░  ~66%
+GERAL                  ███████░░░  ~70%
 
 Minério/Núcleo/Bloco   ████████░░   80%
 Ferramentas (3)        █████░░░░░   50%
 Armadura (4)           ██████████  100%  construída (teste pendente)
 Escudo                 ██████░░░░   60%
 Arco                   ██████░░░░   60%
-Criaturas (3)          ████████░░   80%
+Criaturas (3)          █████████░   90%
 Diabo do Nether        ████████░░   80%
 Bioma/estruturas       ██████░░░░   60%
-História/diálogos      ████░░░░░░   40%
+História/diálogos      █████░░░░░   50%
 Animações/sons         ███░░░░░░░   30%
 Empacotar/testar       ████░░░░░░   40%
 ```
@@ -32,15 +32,16 @@ Empacotar/testar       ████░░░░░░   40%
 - Escudo Infernal (bloqueio por script: segurar + agachar) e Arco Infernal (usa flechas comuns); ícones provisórios
 - Diabo do Nether (modelo e textura convertidos do GLB da Meshy): 350 HP, 3 fases (transformação com aumento de tamanho e textura), 5 ataques por script (Bola de Fogo Infernal, Impacto Demoníaco, Raio do Abismo, Teleporte, Voo), apresentação com título e rugido, barra de chefe
 - Estruturas geradas (`.mcstructure`): Castelo do Diabo, Arena e Portal; bioma Terras da Ruína com névoa
+- Aldeia medieval (estrutura com praça, poço e 6 casas) criada ao entrar no mundo; animações próprias de andar e atacar para as 3 criaturas (não testadas)
 - História (rascunho): Carta do Pai, Guerreiro Sobrevivente, Mapa do Castelo (abre o portal), viagem ao castelo, chefe invocado na arena
 - Nomes em pt_BR e en_US
 
 ### 🔲 Falta
 - Escudo e Arco: modelos/animações finais (não há imagem de referência ainda)
-- Criaturas: animações próprias (spawn nas Terras da Ruína já configurado, não testado)
+- Criaturas: (animações próprias feitas; spawn nas Terras da Ruína já configurado, não testado)
 - Diabo do Nether: animações de ataque, sons próprios, cutscene com câmera, arena e spawn (invocação)
 - Terras da Ruína, Castelo e Arena: refinar interiores, geração natural (hoje é por script) e testar
-- História: textos originais (os atuais são rascunho), cutscene, estruturas da aldeia
+- História: textos originais (os atuais são rascunho) e cutscene
 - Animações, sons e efeitos
 - Testes no jogo
 

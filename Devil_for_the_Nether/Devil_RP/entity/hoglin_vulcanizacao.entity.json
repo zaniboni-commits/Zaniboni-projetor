@@ -13,12 +13,18 @@
         "default": "geometry.devil.hoglin_vulcanizacao"
       },
       "animations": {
-        "walk": "animation.devil.quad.walk",
+        "walk": "animation.devil.hoglin.walk",
+        "attack": "animation.devil.hoglin.attack",
+        "breathe": "animation.devil.idle.breathe",
         "look": "animation.devil.look"
       },
       "scripts": {
         "animate": [
           "walk",
+          "breathe",
+          {
+            "attack": "variable.attack_time > 0"
+          },
           "look"
         ]
       },

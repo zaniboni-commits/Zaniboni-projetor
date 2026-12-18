@@ -13,12 +13,18 @@
         "default": "geometry.devil.esqueleto_vulcanizacao"
       },
       "animations": {
-        "walk": "animation.devil.humanoid.walk",
+        "walk": "animation.devil.skeleton.walk",
+        "attack": "animation.devil.skeleton.attack",
+        "breathe": "animation.devil.idle.breathe",
         "look": "animation.devil.look"
       },
       "scripts": {
         "animate": [
           "walk",
+          "breathe",
+          {
+            "attack": "variable.attack_time > 0"
+          },
           "look"
         ]
       },

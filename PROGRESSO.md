@@ -3,17 +3,17 @@
 Última atualização: 2026-12-17. **Nada foi testado dentro do Minecraft ainda.**
 
 ```
-GERAL                  ███████░░░  ~66%
+GERAL                  ███████░░░  ~70%
 
 Minério/Núcleo/Bloco   ████████░░   80%
 Ferramentas (3)        █████░░░░░   50%
 Armadura (4)           ██████████  100%  construída (teste pendente)
 Escudo                 ██████░░░░   60%
 Arco                   ██████░░░░   60%
-Criaturas (3)          ████████░░   80%
+Criaturas (3)          █████████░   90%
 Diabo do Nether        ████████░░   80%
 Bioma/estruturas       ██████░░░░   60%
-História/diálogos      ████░░░░░░   40%
+História/diálogos      █████░░░░░   50%
 Animações/sons         ███░░░░░░░   30%
 Empacotar/testar       ████░░░░░░   40%
 ```

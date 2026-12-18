@@ -13,12 +13,18 @@
         "default": "geometry.devil.golem_vulcanizacao"
       },
       "animations": {
-        "walk": "animation.devil.humanoid.walk",
+        "walk": "animation.devil.golem.walk",
+        "attack": "animation.devil.golem.attack",
+        "breathe": "animation.devil.idle.breathe",
         "look": "animation.devil.look"
       },
       "scripts": {
         "animate": [
           "walk",
+          "breathe",
+          {
+            "attack": "variable.attack_time > 0"
+          },
           "look"
         ]
       },
